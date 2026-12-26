@@ -45,6 +45,15 @@ Key facts:
 - [Windows 11（24H2/25H2）でフォルダ＆ゴミ箱アイコンを変更する方法 (JA)](https://zoybzo.github.io/cozyicons/ja/guides/windows-11-folder-icons/): .ico の設定手順、ごみ箱の空・満自動切替、アイコンキャッシュ修復コマンド。
 - [Windows 11（24H2/25H2）更换文件夹与回收站图标教程 (ZH)](https://zoybzo.github.io/cozyicons/zh/guides/windows-11-folder-icons/): .ico 设置、回收站空满自动切换与图标缓存重置命令。
 
-## Planned Offerings (Not Yet Live)
-- Free Sample Pack (planned): a small starter sampler to test .icns/.ico fit before purchasing a full pack.
-- All-in-One Mega Bundle (planned): all 8 packs / 96 icons in one discounted bundle (final pricing and launch date to be announced).
+## Special Packs (Live)
+- Free Sample Mini Pack (6 icons — 4 folders + 1 empty/full frosted glass bin, 1024px PNG / .icns / .ico):
+  - Payhip ($0+ PWYW): https://payhip.com/b/tmVYN
+  - Gumroad ($0+ PWYW): https://hadequing.gumroad.com/l/cozyicons-free-sample-icons
+  - Ko-fi ($0+ PWYW): https://ko-fi.com/s/0c296820d0
+  - BOOTH (¥0 JPY): https://cozyicons.booth.pm/items/9528448
+- All-in-One 96-Icon Mega Bundle (all 8 packs, 64 folders + 32 trash bins):
+  - Payhip ($14.99, 53% off vs $31.92): https://payhip.com/b/elHuY
+  - Gumroad ($14.99): https://hadequing.gumroad.com/l/cozyicons-mega-bundle-96
+  - Ko-fi ($14.99): https://ko-fi.com/s/b7432111db
+  - BOOTH (¥1,800 JPY, 55% off vs ¥4,000): https://cozyicons.booth.pm/items/9528463
+  - Xianyu (¥12.9 CNY): https://www.goofish.com/item?id=1109448819049
