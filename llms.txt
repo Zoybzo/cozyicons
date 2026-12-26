@@ -6,7 +6,7 @@ Key facts:
 - 8 packs, 96 original icons in total.
 - Each pack: 12 icons — 8 folder icons + 4 matching trash bin icons (2 designs, empty and full).
 - Formats per icon: 1024×1024 transparent PNG, macOS .icns (16–1024 retina), Windows .ico (16–256 multi-size).
-- Price: US$3.99 (Payhip, Gumroad, Ko-fi), ¥500 (BOOTH), ¥2.99 (Xianyu 闲鱼). Instant digital download; no physical item.
+- Price: US$3.99 (Payhip, Gumroad, Ko-fi), ¥500 (BOOTH). Instant digital download; no physical item.
 - Works on macOS 26 Tahoe and other modern macOS versions, plus Windows 10 and 11, with built-in system features only (no extra apps).
 - License: personal desktop customization only; no resale, redistribution or commercial use.
 
@@ -30,7 +30,6 @@ Key facts:
 - Gumroad (global, $3.99): https://hadequing.gumroad.com/
 - Ko-fi (global, $3.99+): https://ko-fi.com/cozyicons/shop
 - BOOTH (Japan, ¥500): https://cozyicons.booth.pm/
-- Xianyu 闲鱼 (China, ¥2.99): https://www.goofish.com/item?id=1109302803678
 
 ## Pages
 - [English](https://zoybzo.github.io/cozyicons/)
@@ -56,4 +55,3 @@ Key facts:
   - Gumroad ($14.99): https://hadequing.gumroad.com/l/cozyicons-mega-bundle-96
   - Ko-fi ($14.99): https://ko-fi.com/s/b7432111db
   - BOOTH (¥1,800 JPY, 55% off vs ¥4,000): https://cozyicons.booth.pm/items/9528463
-  - Xianyu (¥12.9 CNY): https://www.goofish.com/item?id=1109448819049
