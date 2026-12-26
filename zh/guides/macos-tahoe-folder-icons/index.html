@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>macOS Tahoe 26+ 怎么更换文件夹图标｜自带换色对比 .icns 图标包教程【2026】</title>
+  <meta name="description" content="详解 macOS 26 Tahoe 使用 .icns 更换文件夹图标的步骤、自带「自定义文件夹」颜色/emoji 与原创图标包的对比，以及图标不刷新和回收站说明。">
+  <meta name="theme-color" content="#F8F1E6">
+  <link rel="canonical" href="https://zoybzo.github.io/cozyicons/zh/guides/macos-tahoe-folder-icons/">
+  <link rel="alternate" hreflang="en" href="https://zoybzo.github.io/cozyicons/guides/macos-tahoe-folder-icons/">
+  <link rel="alternate" hreflang="ja" href="https://zoybzo.github.io/cozyicons/ja/guides/macos-tahoe-folder-icons/">
+  <link rel="alternate" hreflang="zh" href="https://zoybzo.github.io/cozyicons/zh/guides/macos-tahoe-folder-icons/">
+  <link rel="alternate" hreflang="x-default" href="https://zoybzo.github.io/cozyicons/guides/macos-tahoe-folder-icons/">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Cozyicons">
+  <meta property="og:title" content="macOS Tahoe 26+ 怎么更换文件夹图标｜自带换色对比 .icns 图标包教程【2026】">
+  <meta property="og:description" content="详解 macOS 26 Tahoe 使用 .icns 更换文件夹图标的步骤、自带「自定义文件夹」颜色/emoji 与原创图标包的对比，以及图标不刷新和回收站说明。">
+  <meta property="og:url" content="https://zoybzo.github.io/cozyicons/zh/guides/macos-tahoe-folder-icons/">
+  <meta property="og:image" content="https://zoybzo.github.io/cozyicons/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../../assets/style.css">
+  <style>
+.guide-hero{padding:48px 0 28px;background:radial-gradient(1100px 440px at 10% -12%,#FFE7D4 0%,rgba(255,231,212,0) 60%),#F8F1E6;border-bottom:1px solid var(--line)}
+.breadcrumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13.5px;color:var(--muted);margin:0 0 18px}
+.breadcrumbs a{text-decoration:none;border-bottom:1px solid transparent}
+.breadcrumbs a:hover{color:var(--accent-dark);border-color:var(--accent)}
+.breadcrumbs span[aria-hidden]{opacity:.55}
+.guide-meta{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13.5px;color:var(--muted);margin:14px 0 22px;font-weight:600}
+.guide-bluf{background:#FFFDF8;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 16px 16px 0;padding:18px 22px;margin:0 0 6px;box-shadow:0 8px 22px rgba(33,26,20,.05)}
+.guide-bluf-label{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:6px}
+.guide-bluf p{margin:0;color:var(--ink);font-size:16.5px;line-height:1.68}
+.guide-main{padding:44px 0 68px;background:#F8F1E6}
+.guide-article{display:grid;gap:42px}
+.guide-article section h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:clamp(23px,2.7vw,31px);line-height:1.28;margin:0 0 14px;color:var(--ink)}
+.guide-article section p{margin:0 0 14px;color:#3F352D;font-size:16.5px;line-height:1.78}
+.guide-article section p:last-child{margin-bottom:0}
+.step-list{list-style:none;counter-reset:st;padding:0;margin:18px 0 0;display:grid;gap:14px}
+.step-list li{counter-increment:st;position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px 18px 62px}
+.step-list li::before{content:counter(st);position:absolute;left:18px;top:18px;width:30px;height:30px;border-radius:9px;background:#FFE4D2;color:var(--accent-dark);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.step-list li strong{display:block;font-size:16.5px;color:var(--ink);margin-bottom:4px}
+.step-list li span{color:#4B4037;font-size:15.5px;line-height:1.68}
+.note-box{margin:18px 0 0;padding:14px 18px;background:#FFFDF8;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;font-size:15px;color:#4B4037}
+.compare-wrap{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.compare-table{width:100%;border-collapse:collapse;font-size:15px;min-width:540px}
+.compare-table th,.compare-table td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.compare-table thead th{background:#F3EADB;color:var(--ink);font-weight:800;font-size:14px}
+.compare-table tbody tr:last-child td{border-bottom:0}
+.compare-table td:first-child{font-weight:700;color:var(--ink);width:26%}
+.cmd-block{margin:14px 0;background:#211A14;color:#FAF5EC;border-radius:14px;padding:16px 18px;overflow-x:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;line-height:1.65;border:1px solid #3A2E25}
+.cmd-block code{white-space:pre}
+.guide-cta{background:#211A14;color:#FAF5EC;border-radius:24px;padding:30px 30px 28px;border:1px solid #3A2E25;box-shadow:0 18px 36px rgba(33,26,20,.14)}
+.guide-cta .cta-eyebrow{display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(235,82,10,.2);color:#FFB48A;font-size:12.5px;font-weight:800;letter-spacing:.04em;margin-bottom:12px}
+.guide-cta h2{color:#FFFDF8;font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:clamp(22px,2.5vw,29px);margin:0 0 10px}
+.guide-cta p{color:#DDD1C3;margin:0 0 18px;font-size:15.5px;line-height:1.7}
+.guide-cta .planned-note{background:rgba(255,253,248,.07);border:1px solid rgba(255,253,248,.14);border-radius:12px;padding:12px 14px;font-size:14px;color:#E8DCCE;margin:0 0 20px}
+.guide-cta-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.guide-cta-actions a{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1px solid rgba(255,253,248,.22);color:#FAF5EC;background:rgba(255,253,248,.06);transition:border-color .15s ease,background .15s ease}
+.guide-cta-actions a:hover{border-color:#FFB48A;background:rgba(235,82,10,.2)}
+.guide-cta-actions a.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.guide-cta-actions a.primary:hover{background:var(--accent-dark)}
+.guide-cta-actions a.hub{background:#FFFDF8;border-color:#FFFDF8;color:#211A14}
+.guide-cta-actions a.hub:hover{background:#F3EADB}
+.other-guides{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:680px){.other-guides{grid-template-columns:1fr}.step-list li{padding:56px 18px 18px}.step-list li::before{left:18px;top:16px}.guide-cta{padding:24px 20px}}
+.other-guide-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-decoration:none;transition:border-color .15s ease,transform .15s ease}
+.other-guide-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.other-guide-card small{display:block;color:var(--accent-dark);font-weight:800;font-size:12px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.other-guide-card strong{display:block;font-size:16px;color:var(--ink);line-height:1.4}
+.footer-guides-strip{margin-top:12px;padding-top:12px;border-top:1px solid rgba(245,235,221,.16);font-size:13px;color:#B8AA9B;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.footer-guides-strip strong{color:#E8DCCE;font-weight:700}
+kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F3EADB;border:1px solid #D9CDBB;border-bottom-width:2px;border-radius:6px;padding:1px 6px;color:#211A14}
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cozyicons","item":"https://zoybzo.github.io/cozyicons/zh/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://zoybzo.github.io/cozyicons/zh/#how-to"},{"@type":"ListItem","position":3,"name":"macOS Tahoe 26+ 怎么更换文件夹图标","item":"https://zoybzo.github.io/cozyicons/zh/guides/macos-tahoe-folder-icons/"}]},{"@type":"HowTo","name":"在 macOS Tahoe 26+ 上使用 .icns 更换文件夹图标","description":"详解 macOS 26 Tahoe 使用 .icns 更换文件夹图标的步骤、自带「自定义文件夹」颜色/emoji 与原创图标包的对比，以及图标不刷新和回收站说明。","totalTime":"PT2M","inLanguage":"zh-CN","tool":[{"@type":"HowToTool","name":"Finder（macOS 26 Tahoe）"},{"@type":"HowToTool","name":"自定义 .icns 图标文件"}],"step":[{"@type":"HowToStep","position":1,"name":"解压并找到 .icns 文件","text":"解压图标包后打开 icns 文件夹。建议优先使用原生 .icns，而不是直接拖 JPG——.icns 自带多尺寸图层和透明背景。"},{"@type":"HowToStep","position":2,"name":"打开文件夹「显示简介」","text":"在 Finder 里单击选中目标文件夹（不要双击打开），按 Command + I，或右键选择「显示简介」。"},{"@type":"HowToStep","position":3,"name":"点选左上角的小图标","text":"点击「显示简介」窗口最左上角的小文件夹图标，看到它周围出现淡色选中框即可。"},{"@type":"HowToStep","position":4,"name":"拖入 .icns 文件","text":"把 .icns 文件直接拖到左上角的小图标上松手，桌面和 Finder 里的图标会立刻刷新。"},{"@type":"HowToStep","position":5,"name":"如果只有透明 PNG（备选方法）","text":"用「预览」打开 PNG，按 Command + A 全选再按 Command + C 复制；回到简介窗口点选小图标，按 Command + V 粘贴。"},{"@type":"HowToStep","position":6,"name":"随时恢复 Tahoe 默认图标","text":"点选简介窗口左上角的自定义小图标，按 Delete 键即可瞬间恢复系统默认样式。"}]},{"@type":"FAQPage","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"macOS 26 Tahoe 还支持用 .icns 换文件夹图标吗？","acceptedAnswer":{"@type":"Answer","text":"支持。Finder 的「显示简介」（Command + I）依旧原生支持标准 .icns 文件，保留透明通道与多尺寸 Retina 清晰度。"}},{"@type":"Question","name":"自带「自定义文件夹」和图标包怎么选？","acceptedAnswer":{"@type":"Answer","text":"只是想快速用颜色和 emoji 区分目录，自带功能就够用；如果追求统一的插画桌面美学，或者 Mac 和 Windows 都要用同一套风格，选 .icns 图标包更合适。"}},{"@type":"Question","name":"为什么换完变成了白色 ICNS 文件图标？","acceptedAnswer":{"@type":"Answer","text":"通常是没有拖准左上角小图标预览区，或文件格式异常。请确认使用标准 .icns 文件直接拖到左上角小图标，或改用「预览」复制粘贴 PNG。"}},{"@type":"Question","name":"macOS 能直接更换废纸篓图标吗？","acceptedAnswer":{"@type":"Answer","text":"不能。系统没有提供内置的废纸篓换图设置，建议保留 SIP 保护，把配套的空/满回收站图标用来美化整理夹或应用快捷方式。"}}]}]}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../../zh/"><img src="../../../assets/favicon.svg" alt="" width="30" height="30">Cozyicons</a>
+    <nav class="top" aria-label="主导航">
+      <a href="../../../zh/#packs">图标包</a>
+      <a href="../../../zh/guides/macos-tahoe-folder-icons/">教程</a>
+      <a href="../../../zh/#buy">购买渠道</a>
+      <a class="lang" href="../../../guides/macos-tahoe-folder-icons/" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="guide-hero">
+    <div class="wrap narrow">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../../zh/">Cozyicons</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../../zh/#how-to">教程</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">macOS 26 Tahoe · 教程</span>
+      </nav>
+      <p class="eyebrow">macOS 26 Tahoe · 教程</p>
+      <h1>macOS Tahoe 26+ 怎么更换文件夹图标</h1>
+      <div class="guide-meta">
+        <span>更新于 2026 年 12 月 26 日</span>
+        <span>阅读约 4 分钟</span>
+        <span>支持 macOS 26 Tahoe 及主流 macOS</span>
+      </div>
+      <div class="guide-bluf">
+        <span class="guide-bluf-label">一句话结论</span>
+        <p>在 macOS Tahoe 26+ 上更换文件夹图标，只需在 Finder 中选中文件夹，按 Command + I 打开「显示简介」，再把标准 .icns 文件拖到左上角的小图标上即可。无需安装第三方软件，立即生效；想恢复默认时，点选该小图标按 Delete 键就行。</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="guide-main">
+    <div class="wrap narrow guide-article">
+      <section>
+        <h2>怎么用 .icns 文件给 macOS Tahoe 换文件夹图标？</h2>
+        <p>macOS 26 Tahoe 依然完整支持标准 .icns 格式，从 16px 列表视图到 1024px 预览都能保持清晰细腻的 Retina 边缘。</p>
+        <ol class="step-list">
+          <li><strong>解压并找到 .icns 文件</strong><span>解压图标包后打开 icns 文件夹。建议优先使用原生 .icns，而不是直接拖 JPG——.icns 自带多尺寸图层和透明背景。</span></li>
+          <li><strong>打开文件夹「显示简介」</strong><span>在 Finder 里单击选中目标文件夹（不要双击打开），按 Command + I，或右键选择「显示简介」。</span></li>
+          <li><strong>点选左上角的小图标</strong><span>点击「显示简介」窗口最左上角的小文件夹图标，看到它周围出现淡色选中框即可。</span></li>
+          <li><strong>拖入 .icns 文件</strong><span>把 .icns 文件直接拖到左上角的小图标上松手，桌面和 Finder 里的图标会立刻刷新。</span></li>
+          <li><strong>如果只有透明 PNG（备选方法）</strong><span>用「预览」打开 PNG，按 Command + A 全选再按 Command + C 复制；回到简介窗口点选小图标，按 Command + V 粘贴。</span></li>
+          <li><strong>随时恢复 Tahoe 默认图标</strong><span>点选简介窗口左上角的自定义小图标，按 Delete 键即可瞬间恢复系统默认样式。</span></li>
+        </ol>
+        <p class="note-box">小提示：如果开启了 iCloud Drive 桌面与文稿同步，另一台 Mac 可能需要几秒钟才会同步显示新的文件夹图标。</p>
+      </section>
+
+      <section>
+        <h2>Tahoe 自带「自定义文件夹」和 .icns 图标包有什么区别？</h2>
+        <p>macOS 26 Tahoe 新增了原生文件夹换色功能，右键就能改颜色、贴 emoji 或 SF Symbol。下面这张表帮你快速决定用哪种。</p>
+        <div class="compare-wrap">
+          <table class="compare-table">
+            <thead><tr><th>对比维度</th><th>Tahoe 自带「自定义文件夹」</th><th>原创 .icns 插画图标包（如 Cozyicons）</th></tr></thead>
+            <tbody>
+              <tr><td>操作方式</td><td>右键文件夹 → 自定义文件夹（选颜色 / emoji / 符号）</td><td>Command + I（显示简介）→ 拖入 .icns 到左上角小图标</td></tr>
+              <tr><td>视觉风格</td><td>Liquid Glass 半透明色调 + 扁平 emoji / 单色图标</td><td>原创插画造型与材质细节，整套桌面统一画风</td></tr>
+              <tr><td>配色自由度</td><td>跟随系统预设颜色与标签色板</td><td>全彩独立美术设计，不受系统强调色限制</td></tr>
+              <tr><td>配套回收站图标</td><td>不支持（此菜单不能改 Dock 废纸篓）</td><td>自带空/满配色回收站（Mac 上可作整理文件夹或 App 图标）</td></tr>
+              <tr><td>跨平台通用</td><td>仅限 macOS 26 Tahoe</td><td>包内同时含 .icns + .ico + 1024px PNG，Mac / Win 通吃</td></tr>
+              <tr><td>恢复默认</td><td>在自定义菜单中清除颜色/符号</td><td>点选简介左上角小图标按 Delete</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>拖入后显示通用 ICNS 图标，或想换废纸篓怎么办？</h2>
+        <p>如果图标变成了写着「ICNS」的白色文件图标，说明拖拽位置没有准确落到左上角小图标上，或者拖入了不兼容格式。如果只是缩略图缓存没刷新，可以在终端执行下面的命令重启 Finder。</p>
+        <div class="cmd-block"><code>killall Finder</code></div>
+        <p>关于废纸篓（回收站）图标：macOS 26 Tahoe 的 Dock 系统图标受 SIP 保护，没有官方换图入口。为了系统安全，不建议关闭 SIP，直接把套包里的空/满回收站图标用作「待整理」「归档」文件夹图标更实用。</p>
+      </section>
+      <section>
+        <h2>常见问题</h2>
+        <div class="faq-list">
+          <div class="faq"><h3>macOS 26 Tahoe 还支持用 .icns 换文件夹图标吗？</h3><p>支持。Finder 的「显示简介」（Command + I）依旧原生支持标准 .icns 文件，保留透明通道与多尺寸 Retina 清晰度。</p></div>
+          <div class="faq"><h3>自带「自定义文件夹」和图标包怎么选？</h3><p>只是想快速用颜色和 emoji 区分目录，自带功能就够用；如果追求统一的插画桌面美学，或者 Mac 和 Windows 都要用同一套风格，选 .icns 图标包更合适。</p></div>
+          <div class="faq"><h3>为什么换完变成了白色 ICNS 文件图标？</h3><p>通常是没有拖准左上角小图标预览区，或文件格式异常。请确认使用标准 .icns 文件直接拖到左上角小图标，或改用「预览」复制粘贴 PNG。</p></div>
+          <div class="faq"><h3>macOS 能直接更换废纸篓图标吗？</h3><p>不能。系统没有提供内置的废纸篓换图设置，建议保留 SIP 保护，把配套的空/满回收站图标用来美化整理夹或应用快捷方式。</p></div>
+        </div>
+      </section>
+
+      <section class="guide-cta">
+        <span class="cta-eyebrow">Cozyicons · 8 套 · 96 枚原创图标</span>
+        <h2>想把桌面文件夹一次换成同一套画风？</h2>
+        <p>每套 Cozyicons 都包含 8 个文件夹图标 + 4 个配套回收站图标（空/满），附 1024×1024 透明 PNG、macOS 原生 .icns 与 Windows 多尺寸 .ico，以及中英双语快速上手指南。</p>
+        <p class="planned-note">筹备中：免费体验版（Free Sample）与全系列合集包（Mega Bundle）正在规划中，定价与上线时间后续公布。</p>
+        <div class="guide-cta-actions">
+          <a class="hub" href="https://zoybzo.github.io/cozyicons/zh/">查看全部 8 套</a>
+          <a class="primary" href="https://www.goofish.com/item?id=1109302803678" target="_blank" rel="noopener">闲鱼 · 中国 · ¥2.99</a>
+          <a href="https://payhip.com/cozyicons" target="_blank" rel="noopener">Payhip · 海外 · $3.99</a>
+          <a href="https://hadequing.gumroad.com/" target="_blank" rel="noopener">Gumroad · 海外 · $3.99</a>
+          <a href="https://ko-fi.com/cozyicons/shop" target="_blank" rel="noopener">Ko-fi · 海外 · $3.99+</a>
+          <a href="https://cozyicons.booth.pm/" target="_blank" rel="noopener">BOOTH · 日本 · ¥500</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>更多桌面美化教程</h2>
+        <div class="other-guides">
+          <a class="other-guide-card" href="../../../zh/guides/macos-tahoe-folder-icons/">
+            <small>macOS 26 Tahoe</small>
+            <strong>macOS Tahoe 26+ 更换文件夹图标教程</strong>
+          </a>
+          <a class="other-guide-card" href="../../../zh/guides/windows-11-folder-icons/">
+            <small>Windows 11 24H2 / 25H2</small>
+            <strong>Windows 11 24H2/25H2 文件夹与回收站教程</strong>
+          </a>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-row">
+      <p>© 2026 Cozyicons · Mac / Windows 原创文件夹图标 · by Trurl’s Super Base</p>
+      <p class="langs"><a href="../../../guides/macos-tahoe-folder-icons/">English</a> · <a href="../../../ja/guides/macos-tahoe-folder-icons/">日本語</a> · <a href="../../../zh/guides/macos-tahoe-folder-icons/" aria-current="page">中文</a></p>
+    </div>
+    <div class="footer-guides-strip">
+      <strong>教程：</strong>
+      <a href="../../../zh/guides/macos-tahoe-folder-icons/">macOS Tahoe 26+ 更换文件夹图标教程</a>
+      <a href="../../../zh/guides/windows-11-folder-icons/">Windows 11 24H2/25H2 文件夹与回收站教程</a>
+      <a href="../../../zh/">查看全部 8 套</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

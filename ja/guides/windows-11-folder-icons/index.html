@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Windows 11（24H2/25H2）フォルダ＆ゴミ箱アイコン変更ガイド｜自動切替・キャッシュ修復【2026】</title>
+  <meta name="description" content="Windows 11 24H2/25H2 でフォルダアイコンを .ico に変更する手順、ごみ箱の空・満自動切替の設定方法、アイコンキャッシュの再構築コマンドまでわかりやすく解説。">
+  <meta name="theme-color" content="#F8F1E6">
+  <link rel="canonical" href="https://zoybzo.github.io/cozyicons/ja/guides/windows-11-folder-icons/">
+  <link rel="alternate" hreflang="en" href="https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/">
+  <link rel="alternate" hreflang="ja" href="https://zoybzo.github.io/cozyicons/ja/guides/windows-11-folder-icons/">
+  <link rel="alternate" hreflang="zh" href="https://zoybzo.github.io/cozyicons/zh/guides/windows-11-folder-icons/">
+  <link rel="alternate" hreflang="x-default" href="https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/">
+  <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Cozyicons">
+  <meta property="og:title" content="Windows 11（24H2/25H2）フォルダ＆ゴミ箱アイコン変更ガイド｜自動切替・キャッシュ修復【2026】">
+  <meta property="og:description" content="Windows 11 24H2/25H2 でフォルダアイコンを .ico に変更する手順、ごみ箱の空・満自動切替の設定方法、アイコンキャッシュの再構築コマンドまでわかりやすく解説。">
+  <meta property="og:url" content="https://zoybzo.github.io/cozyicons/ja/guides/windows-11-folder-icons/">
+  <meta property="og:image" content="https://zoybzo.github.io/cozyicons/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../../assets/style.css">
+  <style>
+.guide-hero{padding:48px 0 28px;background:radial-gradient(1100px 440px at 10% -12%,#FFE7D4 0%,rgba(255,231,212,0) 60%),#F8F1E6;border-bottom:1px solid var(--line)}
+.breadcrumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13.5px;color:var(--muted);margin:0 0 18px}
+.breadcrumbs a{text-decoration:none;border-bottom:1px solid transparent}
+.breadcrumbs a:hover{color:var(--accent-dark);border-color:var(--accent)}
+.breadcrumbs span[aria-hidden]{opacity:.55}
+.guide-meta{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13.5px;color:var(--muted);margin:14px 0 22px;font-weight:600}
+.guide-bluf{background:#FFFDF8;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 16px 16px 0;padding:18px 22px;margin:0 0 6px;box-shadow:0 8px 22px rgba(33,26,20,.05)}
+.guide-bluf-label{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:6px}
+.guide-bluf p{margin:0;color:var(--ink);font-size:16.5px;line-height:1.68}
+.guide-main{padding:44px 0 68px;background:#F8F1E6}
+.guide-article{display:grid;gap:42px}
+.guide-article section h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:clamp(23px,2.7vw,31px);line-height:1.28;margin:0 0 14px;color:var(--ink)}
+.guide-article section p{margin:0 0 14px;color:#3F352D;font-size:16.5px;line-height:1.78}
+.guide-article section p:last-child{margin-bottom:0}
+.step-list{list-style:none;counter-reset:st;padding:0;margin:18px 0 0;display:grid;gap:14px}
+.step-list li{counter-increment:st;position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px 18px 62px}
+.step-list li::before{content:counter(st);position:absolute;left:18px;top:18px;width:30px;height:30px;border-radius:9px;background:#FFE4D2;color:var(--accent-dark);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.step-list li strong{display:block;font-size:16.5px;color:var(--ink);margin-bottom:4px}
+.step-list li span{color:#4B4037;font-size:15.5px;line-height:1.68}
+.note-box{margin:18px 0 0;padding:14px 18px;background:#FFFDF8;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;font-size:15px;color:#4B4037}
+.compare-wrap{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.compare-table{width:100%;border-collapse:collapse;font-size:15px;min-width:540px}
+.compare-table th,.compare-table td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.compare-table thead th{background:#F3EADB;color:var(--ink);font-weight:800;font-size:14px}
+.compare-table tbody tr:last-child td{border-bottom:0}
+.compare-table td:first-child{font-weight:700;color:var(--ink);width:26%}
+.cmd-block{margin:14px 0;background:#211A14;color:#FAF5EC;border-radius:14px;padding:16px 18px;overflow-x:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;line-height:1.65;border:1px solid #3A2E25}
+.cmd-block code{white-space:pre}
+.guide-cta{background:#211A14;color:#FAF5EC;border-radius:24px;padding:30px 30px 28px;border:1px solid #3A2E25;box-shadow:0 18px 36px rgba(33,26,20,.14)}
+.guide-cta .cta-eyebrow{display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(235,82,10,.2);color:#FFB48A;font-size:12.5px;font-weight:800;letter-spacing:.04em;margin-bottom:12px}
+.guide-cta h2{color:#FFFDF8;font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:clamp(22px,2.5vw,29px);margin:0 0 10px}
+.guide-cta p{color:#DDD1C3;margin:0 0 18px;font-size:15.5px;line-height:1.7}
+.guide-cta .planned-note{background:rgba(255,253,248,.07);border:1px solid rgba(255,253,248,.14);border-radius:12px;padding:12px 14px;font-size:14px;color:#E8DCCE;margin:0 0 20px}
+.guide-cta-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.guide-cta-actions a{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1px solid rgba(255,253,248,.22);color:#FAF5EC;background:rgba(255,253,248,.06);transition:border-color .15s ease,background .15s ease}
+.guide-cta-actions a:hover{border-color:#FFB48A;background:rgba(235,82,10,.2)}
+.guide-cta-actions a.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.guide-cta-actions a.primary:hover{background:var(--accent-dark)}
+.guide-cta-actions a.hub{background:#FFFDF8;border-color:#FFFDF8;color:#211A14}
+.guide-cta-actions a.hub:hover{background:#F3EADB}
+.other-guides{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:680px){.other-guides{grid-template-columns:1fr}.step-list li{padding:56px 18px 18px}.step-list li::before{left:18px;top:16px}.guide-cta{padding:24px 20px}}
+.other-guide-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-decoration:none;transition:border-color .15s ease,transform .15s ease}
+.other-guide-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.other-guide-card small{display:block;color:var(--accent-dark);font-weight:800;font-size:12px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.other-guide-card strong{display:block;font-size:16px;color:var(--ink);line-height:1.4}
+.footer-guides-strip{margin-top:12px;padding-top:12px;border-top:1px solid rgba(245,235,221,.16);font-size:13px;color:#B8AA9B;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.footer-guides-strip strong{color:#E8DCCE;font-weight:700}
+kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F3EADB;border:1px solid #D9CDBB;border-bottom-width:2px;border-radius:6px;padding:1px 6px;color:#211A14}
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cozyicons","item":"https://zoybzo.github.io/cozyicons/ja/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://zoybzo.github.io/cozyicons/ja/#how-to"},{"@type":"ListItem","position":3,"name":"Windows 11（24H2/25H2）でフォルダ＆ゴミ箱アイコンを変更する方法","item":"https://zoybzo.github.io/cozyicons/ja/guides/windows-11-folder-icons/"}]},{"@type":"HowTo","name":"Windows 11 24H2/25H2 でフォルダとごみ箱アイコンを変更する方法","description":"Windows 11 24H2/25H2 でフォルダアイコンを .ico に変更する手順、ごみ箱の空・満自動切替の設定方法、アイコンキャッシュの再構築コマンドまでわかりやすく解説。","totalTime":"PT3M","inLanguage":"ja","tool":[{"@type":"HowToTool","name":"エクスプローラー（Windows 11 24H2 / 25H2）"},{"@type":"HowToTool","name":"マルチサイズ .ico ファイル"}],"step":[{"@type":"HowToStep","position":1,"name":".ico フォルダを固定の場所に置く","text":"zip を解凍し、ico フォルダを D:\\Icons\\Cozyicons や C:\\Users\\ユーザー名\\Pictures\\Icons など、今後移動・削除しない場所へコピーします。"},{"@type":"HowToStep","position":2,"name":"フォルダの「プロパティ」を開く","text":"変更したいフォルダを右クリック →「プロパティ」を選びます（選択後に Alt + Enter でもすぐ開けます）。"},{"@type":"HowToStep","position":3,"name":"「カスタマイズ」→「アイコンの変更」を開く","text":"上部の「カスタマイズ」タブに切り替え、下部の「アイコンの変更…」をクリックします。"},{"@type":"HowToStep","position":4,"name":".ico ファイルを選択して適用する","text":"「参照…」からマルチサイズ .ico（16〜256px 推奨）を選び、「開く」→「OK」→「適用」→「OK」で完了です。"},{"@type":"HowToStep","position":5,"name":"反映されないときは F5 で更新する","text":"すぐに切り替わらない場合は、デスクトップやエクスプローラーの余白をクリックして F5 キーを押してください。"},{"@type":"HowToStep","position":6,"name":"デスクトップ アイコンの設定を開く","text":"「設定」（Win + I）→「個人用設定」→「テーマ」→ 関連設定の「デスクトップ アイコンの設定」を開きます。"},{"@type":"HowToStep","position":7,"name":"「ごみ箱（いっぱい）」を指定する","text":"「ごみ箱（いっぱい）」を選んで「アイコンの変更…」→「参照…」から満用の .ico を指定し、「OK」をクリックします。"},{"@type":"HowToStep","position":8,"name":"「ごみ箱（空）」を指定する","text":"続いて「ごみ箱（空）」を選び、同じ手順で空用の .ico を指定して「OK」をクリックします。"},{"@type":"HowToStep","position":9,"name":"適用して動作を確認する","text":"「適用」→「OK」をクリック。表示が古い場合はデスクトップを右クリック →「最新の情報に更新」（または F5）を押します。"}]},{"@type":"FAQPage","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Windows 11 24H2 / 25H2 でも .ico パックは使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。標準のマルチサイズ .ico（16×16〜256×256）であれば、プロパティ → カスタマイズ → アイコンの変更からそのまま利用できます。"}},{"@type":"Question","name":"設定したフォルダアイコンが黄色い標準に戻ってしまいました。","acceptedAnswer":{"@type":"Answer","text":"元の .ico ファイルを移動・削除・名前変更した可能性が高いです。D:\\Icons のような固定フォルダに置いてから再度指定してください。"}},{"@type":"Question","name":"ごみ箱のアイコンは空と満で本当に自動切替されますか？","acceptedAnswer":{"@type":"Answer","text":"はい。「デスクトップ アイコンの設定」で空用と満用をそれぞれ設定すれば、ごみ箱の中身に応じて Windows 11 が自動で切り替えます。"}},{"@type":"Question","name":"アイコンがぼやける・変わらないときの最短の直し方は？","acceptedAnswer":{"@type":"Answer","text":"まず F5 で更新し、次に ie4uinit.exe -show を実行します。それでも直らない場合は %localappdata%\\Microsoft\\Windows\\Explorer の iconcache* を削除して explorer.exe を再起動してください。"}}]}]}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../../ja/"><img src="../../../assets/favicon.svg" alt="" width="30" height="30">Cozyicons</a>
+    <nav class="top" aria-label="メインナビゲーション">
+      <a href="../../../ja/#packs">パック一覧</a>
+      <a href="../../../ja/guides/macos-tahoe-folder-icons/">ガイド</a>
+      <a href="../../../ja/#buy">購入先</a>
+      <a class="lang" href="../../../guides/windows-11-folder-icons/" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="guide-hero">
+    <div class="wrap narrow">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../../ja/">Cozyicons</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../../ja/#how-to">ガイド</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Windows 11 24H2 / 25H2 · ガイド</span>
+      </nav>
+      <p class="eyebrow">Windows 11 24H2 / 25H2 · ガイド</p>
+      <h1>Windows 11（24H2/25H2）でフォルダ＆ゴミ箱アイコンを変更する方法</h1>
+      <div class="guide-meta">
+        <span>更新日：2026年12月26日</span>
+        <span>読了目安：約4分</span>
+        <span>Windows 11 24H2 / 25H2 ＆ Windows 10 対応</span>
+      </div>
+      <div class="guide-bluf">
+        <span class="guide-bluf-label">結論（30秒で要点）</span>
+        <p>Windows 11 24H2 / 25H2 でフォルダアイコンを変更するには、フォルダを右クリック →「プロパティ」→「カスタマイズ」→「アイコンの変更」からマルチサイズ .ico ファイルを選びます。ごみ箱は「デスクトップ アイコンの設定」で空用・満用を別々に指定すると自動で切り替わります。元ファイルは D:\Icons など固定の場所に保管してください。</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="guide-main">
+    <div class="wrap narrow guide-article">
+      <section>
+        <h2>Windows 11 24H2 / 25H2 でフォルダアイコンを変更する手順は？</h2>
+        <p>Windows は各フォルダ内の隠しファイル（desktop.ini）で .ico のパスを参照します。先に移動しない場所へ保存しておくと、あとでアイコンが消えません。</p>
+        <ol class="step-list">
+          <li><strong>.ico フォルダを固定の場所に置く</strong><span>zip を解凍し、ico フォルダを D:\Icons\Cozyicons や C:\Users\ユーザー名\Pictures\Icons など、今後移動・削除しない場所へコピーします。</span></li>
+          <li><strong>フォルダの「プロパティ」を開く</strong><span>変更したいフォルダを右クリック →「プロパティ」を選びます（選択後に Alt + Enter でもすぐ開けます）。</span></li>
+          <li><strong>「カスタマイズ」→「アイコンの変更」を開く</strong><span>上部の「カスタマイズ」タブに切り替え、下部の「アイコンの変更…」をクリックします。</span></li>
+          <li><strong>.ico ファイルを選択して適用する</strong><span>「参照…」からマルチサイズ .ico（16〜256px 推奨）を選び、「開く」→「OK」→「適用」→「OK」で完了です。</span></li>
+          <li><strong>反映されないときは F5 で更新する</strong><span>すぐに切り替わらない場合は、デスクトップやエクスプローラーの余白をクリックして F5 キーを押してください。</span></li>
+        </ol>
+        <p class="note-box">注意：適用後に元の .ico ファイルを移動・削除するとデフォルトの黄色いフォルダに戻ります。OneDrive 内の場合は「このデバイス上で常に保持する」にしておくと安心です。</p>
+      </section>
+
+      <section>
+        <h2>ごみ箱アイコンを「空／満」で自動切替させるには？</h2>
+        <p>Windows 11 は標準でごみ箱の「空」「満」それぞれのアイコン設定に対応しています。ファイルを削除したりごみ箱を空にしたりすると、自動で見た目が切り替わります。</p>
+        <ol class="step-list">
+          <li><strong>デスクトップ アイコンの設定を開く</strong><span>「設定」（Win + I）→「個人用設定」→「テーマ」→ 関連設定の「デスクトップ アイコンの設定」を開きます。</span></li>
+          <li><strong>「ごみ箱（いっぱい）」を指定する</strong><span>「ごみ箱（いっぱい）」を選んで「アイコンの変更…」→「参照…」から満用の .ico を指定し、「OK」をクリックします。</span></li>
+          <li><strong>「ごみ箱（空）」を指定する</strong><span>続いて「ごみ箱（空）」を選び、同じ手順で空用の .ico を指定して「OK」をクリックします。</span></li>
+          <li><strong>適用して動作を確認する</strong><span>「適用」→「OK」をクリック。表示が古い場合はデスクトップを右クリック →「最新の情報に更新」（または F5）を押します。</span></li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Windows 11 24H2 / 25H2 でアイコンキャッシュがおかしいときの修復方法は？</h2>
+        <p>大型アップデート後やアイコンを何度も差し替えたあとに、表示がぼやけたり古いまま残ったりすることがあります。まずは軽量な更新コマンドを試し、直らない場合にキャッシュを再構築します。</p>
+        <div class="cmd-block"><code>ie4uinit.exe -show</code></div>
+        <p>上記で改善しない場合は、コマンドプロンプトで以下のコマンドを順に実行してエクスプローラーを再起動し、アイコンキャッシュを作り直してください。</p>
+        <div class="cmd-block"><code>taskkill /f /im explorer.exe
+del /a /q &quot;%localappdata%\IconCache.db&quot;
+del /a /f /q &quot;%localappdata%\Microsoft\Windows\Explorer\iconcache*&quot;
+start explorer.exe</code></div>
+        <p class="note-box">削除時にアクセス拒否が出る場合は、開いているエクスプローラーを閉じるか、削除後に一度 PC を再起動すると新しいキャッシュが自動生成されます。</p>
+      </section>
+      <section>
+        <h2>よくある質問</h2>
+        <div class="faq-list">
+          <div class="faq"><h3>Windows 11 24H2 / 25H2 でも .ico パックは使えますか？</h3><p>はい。標準のマルチサイズ .ico（16×16〜256×256）であれば、プロパティ → カスタマイズ → アイコンの変更からそのまま利用できます。</p></div>
+          <div class="faq"><h3>設定したフォルダアイコンが黄色い標準に戻ってしまいました。</h3><p>元の .ico ファイルを移動・削除・名前変更した可能性が高いです。D:\Icons のような固定フォルダに置いてから再度指定してください。</p></div>
+          <div class="faq"><h3>ごみ箱のアイコンは空と満で本当に自動切替されますか？</h3><p>はい。「デスクトップ アイコンの設定」で空用と満用をそれぞれ設定すれば、ごみ箱の中身に応じて Windows 11 が自動で切り替えます。</p></div>
+          <div class="faq"><h3>アイコンがぼやける・変わらないときの最短の直し方は？</h3><p>まず F5 で更新し、次に ie4uinit.exe -show を実行します。それでも直らない場合は %localappdata%\Microsoft\Windows\Explorer の iconcache* を削除して explorer.exe を再起動してください。</p></div>
+        </div>
+      </section>
+
+      <section class="guide-cta">
+        <span class="cta-eyebrow">Cozyicons · 全8パック・96種のオリジナルアイコン</span>
+        <h2>統一感のあるフォルダアイコンで、デスクトップを整えませんか？</h2>
+        <p>すべての Cozyicons パックに「フォルダ8種＋おそろいのゴミ箱4種（空・満）」を収録。1024×1024 透過PNG・macOS用 .icns・Windows用 .ico の3形式と英語/中国語ガイド付きです。</p>
+        <p class="planned-note">公開予定：無料お試しサンプルパックと全パック収録のメガバンドルを準備中です（価格・日程は後日発表）。</p>
+        <div class="guide-cta-actions">
+          <a class="hub" href="https://zoybzo.github.io/cozyicons/ja/">全8パックを見る</a>
+          <a class="primary" href="https://cozyicons.booth.pm/" target="_blank" rel="noopener">BOOTH · 日本 · ¥500</a>
+          <a href="https://payhip.com/cozyicons" target="_blank" rel="noopener">Payhip · 海外 · $3.99</a>
+          <a href="https://hadequing.gumroad.com/" target="_blank" rel="noopener">Gumroad · 海外 · $3.99</a>
+          <a href="https://ko-fi.com/cozyicons/shop" target="_blank" rel="noopener">Ko-fi · 海外 · $3.99〜</a>
+          <a href="https://www.goofish.com/item?id=1109302803678" target="_blank" rel="noopener">Xianyu 閑魚 · 中国 · ¥2.99</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>その他のデスクトップ設定ガイド</h2>
+        <div class="other-guides">
+          <a class="other-guide-card" href="../../../ja/guides/macos-tahoe-folder-icons/">
+            <small>macOS 26 Tahoe</small>
+            <strong>macOS Tahoe 26+ フォルダアイコン変更ガイド</strong>
+          </a>
+          <a class="other-guide-card" href="../../../ja/guides/windows-11-folder-icons/">
+            <small>Windows 11 24H2 / 25H2</small>
+            <strong>Windows 11 24H2/25H2 フォルダ＆ゴミ箱変更ガイド</strong>
+          </a>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-row">
+      <p>© 2026 Cozyicons · Mac・Windows対応のオリジナル フォルダアイコン by Trurl’s Super Base</p>
+      <p class="langs"><a href="../../../guides/windows-11-folder-icons/">English</a> · <a href="../../../ja/guides/windows-11-folder-icons/" aria-current="page">日本語</a> · <a href="../../../zh/guides/windows-11-folder-icons/">中文</a></p>
+    </div>
+    <div class="footer-guides-strip">
+      <strong>ガイド：</strong>
+      <a href="../../../ja/guides/macos-tahoe-folder-icons/">macOS Tahoe 26+ フォルダアイコン変更ガイド</a>
+      <a href="../../../ja/guides/windows-11-folder-icons/">Windows 11 24H2/25H2 フォルダ＆ゴミ箱変更ガイド</a>
+      <a href="../../../ja/">全8パックを見る</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,34 @@
+name: IndexNow Ping
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  ping-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit all Cozyicons URLs to IndexNow
+        run: |
+          curl -fsS -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d '{
+              "host": "zoybzo.github.io",
+              "key": "a7f3c9e2b84d4f1a9c6e0d5b2f7a3c81",
+              "keyLocation": "https://zoybzo.github.io/cozyicons/a7f3c9e2b84d4f1a9c6e0d5b2f7a3c81.txt",
+              "urlList": [
+                "https://zoybzo.github.io/cozyicons/",
+                "https://zoybzo.github.io/cozyicons/ja/",
+                "https://zoybzo.github.io/cozyicons/zh/",
+                "https://zoybzo.github.io/cozyicons/guides/macos-tahoe-folder-icons/",
+                "https://zoybzo.github.io/cozyicons/ja/guides/macos-tahoe-folder-icons/",
+                "https://zoybzo.github.io/cozyicons/zh/guides/macos-tahoe-folder-icons/",
+                "https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/",
+                "https://zoybzo.github.io/cozyicons/ja/guides/windows-11-folder-icons/",
+                "https://zoybzo.github.io/cozyicons/zh/guides/windows-11-folder-icons/"
+              ]
+            }'

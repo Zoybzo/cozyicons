@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Change Folder &amp; Recycle Bin Icons on Windows 11 (24H2 / 25H2 Guide) | Cozyicons</title>
+  <meta name="description" content="Learn how to change folder icons and auto-switching empty/full Recycle Bin icons on Windows 11 24H2 &amp; 25H2 using .ico files, plus icon cache reset commands.">
+  <meta name="theme-color" content="#F8F1E6">
+  <link rel="canonical" href="https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/">
+  <link rel="alternate" hreflang="en" href="https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/">
+  <link rel="alternate" hreflang="ja" href="https://zoybzo.github.io/cozyicons/ja/guides/windows-11-folder-icons/">
+  <link rel="alternate" hreflang="zh" href="https://zoybzo.github.io/cozyicons/zh/guides/windows-11-folder-icons/">
+  <link rel="alternate" hreflang="x-default" href="https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Cozyicons">
+  <meta property="og:title" content="How to Change Folder &amp; Recycle Bin Icons on Windows 11 (24H2 / 25H2 Guide) | Cozyicons">
+  <meta property="og:description" content="Learn how to change folder icons and auto-switching empty/full Recycle Bin icons on Windows 11 24H2 &amp; 25H2 using .ico files, plus icon cache reset commands.">
+  <meta property="og:url" content="https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/">
+  <meta property="og:image" content="https://zoybzo.github.io/cozyicons/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <style>
+.guide-hero{padding:48px 0 28px;background:radial-gradient(1100px 440px at 10% -12%,#FFE7D4 0%,rgba(255,231,212,0) 60%),#F8F1E6;border-bottom:1px solid var(--line)}
+.breadcrumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13.5px;color:var(--muted);margin:0 0 18px}
+.breadcrumbs a{text-decoration:none;border-bottom:1px solid transparent}
+.breadcrumbs a:hover{color:var(--accent-dark);border-color:var(--accent)}
+.breadcrumbs span[aria-hidden]{opacity:.55}
+.guide-meta{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13.5px;color:var(--muted);margin:14px 0 22px;font-weight:600}
+.guide-bluf{background:#FFFDF8;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 16px 16px 0;padding:18px 22px;margin:0 0 6px;box-shadow:0 8px 22px rgba(33,26,20,.05)}
+.guide-bluf-label{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:6px}
+.guide-bluf p{margin:0;color:var(--ink);font-size:16.5px;line-height:1.68}
+.guide-main{padding:44px 0 68px;background:#F8F1E6}
+.guide-article{display:grid;gap:42px}
+.guide-article section h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:clamp(23px,2.7vw,31px);line-height:1.28;margin:0 0 14px;color:var(--ink)}
+.guide-article section p{margin:0 0 14px;color:#3F352D;font-size:16.5px;line-height:1.78}
+.guide-article section p:last-child{margin-bottom:0}
+.step-list{list-style:none;counter-reset:st;padding:0;margin:18px 0 0;display:grid;gap:14px}
+.step-list li{counter-increment:st;position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px 18px 62px}
+.step-list li::before{content:counter(st);position:absolute;left:18px;top:18px;width:30px;height:30px;border-radius:9px;background:#FFE4D2;color:var(--accent-dark);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.step-list li strong{display:block;font-size:16.5px;color:var(--ink);margin-bottom:4px}
+.step-list li span{color:#4B4037;font-size:15.5px;line-height:1.68}
+.note-box{margin:18px 0 0;padding:14px 18px;background:#FFFDF8;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;font-size:15px;color:#4B4037}
+.compare-wrap{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.compare-table{width:100%;border-collapse:collapse;font-size:15px;min-width:540px}
+.compare-table th,.compare-table td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.compare-table thead th{background:#F3EADB;color:var(--ink);font-weight:800;font-size:14px}
+.compare-table tbody tr:last-child td{border-bottom:0}
+.compare-table td:first-child{font-weight:700;color:var(--ink);width:26%}
+.cmd-block{margin:14px 0;background:#211A14;color:#FAF5EC;border-radius:14px;padding:16px 18px;overflow-x:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;line-height:1.65;border:1px solid #3A2E25}
+.cmd-block code{white-space:pre}
+.guide-cta{background:#211A14;color:#FAF5EC;border-radius:24px;padding:30px 30px 28px;border:1px solid #3A2E25;box-shadow:0 18px 36px rgba(33,26,20,.14)}
+.guide-cta .cta-eyebrow{display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(235,82,10,.2);color:#FFB48A;font-size:12.5px;font-weight:800;letter-spacing:.04em;margin-bottom:12px}
+.guide-cta h2{color:#FFFDF8;font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:clamp(22px,2.5vw,29px);margin:0 0 10px}
+.guide-cta p{color:#DDD1C3;margin:0 0 18px;font-size:15.5px;line-height:1.7}
+.guide-cta .planned-note{background:rgba(255,253,248,.07);border:1px solid rgba(255,253,248,.14);border-radius:12px;padding:12px 14px;font-size:14px;color:#E8DCCE;margin:0 0 20px}
+.guide-cta-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.guide-cta-actions a{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1px solid rgba(255,253,248,.22);color:#FAF5EC;background:rgba(255,253,248,.06);transition:border-color .15s ease,background .15s ease}
+.guide-cta-actions a:hover{border-color:#FFB48A;background:rgba(235,82,10,.2)}
+.guide-cta-actions a.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.guide-cta-actions a.primary:hover{background:var(--accent-dark)}
+.guide-cta-actions a.hub{background:#FFFDF8;border-color:#FFFDF8;color:#211A14}
+.guide-cta-actions a.hub:hover{background:#F3EADB}
+.other-guides{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:680px){.other-guides{grid-template-columns:1fr}.step-list li{padding:56px 18px 18px}.step-list li::before{left:18px;top:16px}.guide-cta{padding:24px 20px}}
+.other-guide-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-decoration:none;transition:border-color .15s ease,transform .15s ease}
+.other-guide-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.other-guide-card small{display:block;color:var(--accent-dark);font-weight:800;font-size:12px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.other-guide-card strong{display:block;font-size:16px;color:var(--ink);line-height:1.4}
+.footer-guides-strip{margin-top:12px;padding-top:12px;border-top:1px solid rgba(245,235,221,.16);font-size:13px;color:#B8AA9B;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.footer-guides-strip strong{color:#E8DCCE;font-weight:700}
+kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F3EADB;border:1px solid #D9CDBB;border-bottom-width:2px;border-radius:6px;padding:1px 6px;color:#211A14}
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cozyicons","item":"https://zoybzo.github.io/cozyicons/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://zoybzo.github.io/cozyicons/#how-to"},{"@type":"ListItem","position":3,"name":"How to Change Folder \u0026 Recycle Bin Icons on Windows 11 (24H2 / 25H2)","item":"https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/"}]},{"@type":"HowTo","name":"How to change folder icons and the Recycle Bin icon on Windows 11 24H2/25H2","description":"Learn how to change folder icons and auto-switching empty/full Recycle Bin icons on Windows 11 24H2 \u0026 25H2 using .ico files, plus icon cache reset commands.","totalTime":"PT3M","inLanguage":"en","tool":[{"@type":"HowToTool","name":"File Explorer (Windows 11 24H2 / 25H2)"},{"@type":"HowToTool","name":"Multi-size .ico icon files"}],"step":[{"@type":"HowToStep","position":1,"name":"Move your .ico folder to a permanent path","text":"Unzip your pack and copy the ico folder somewhere you will never rename or delete — for example D:\\Icons\\Cozyicons or C:\\Users\\YourName\\Pictures\\Icons."},{"@type":"HowToStep","position":2,"name":"Open folder Properties","text":"Right-click the folder you want to customize and choose Properties. (On Windows 11, you can press Alt + Enter after selecting the folder to open it faster.)"},{"@type":"HowToStep","position":3,"name":"Open the Customize tab → Change Icon","text":"Switch to the Customize tab at the top of the Properties dialog, then click the Change Icon… button near the bottom."},{"@type":"HowToStep","position":4,"name":"Browse to your .ico file","text":"Click Browse…, select your multi-size .ico file (16–256px recommended), then click Open → OK → Apply → OK."},{"@type":"HowToStep","position":5,"name":"Refresh File Explorer if needed","text":"Click an empty spot on the Desktop or inside Explorer and press F5 if the icon does not swap right away."},{"@type":"HowToStep","position":6,"name":"Open Desktop icon settings","text":"Open Settings (Win + I) → Personalization → Themes → scroll to Related settings and click Desktop icon settings."},{"@type":"HowToStep","position":7,"name":"Assign the Full icon","text":"Select Recycle Bin (full) → click Change Icon… → Browse… → choose your matching “Full” .ico file → click OK."},{"@type":"HowToStep","position":8,"name":"Assign the Empty icon","text":"Select Recycle Bin (empty) → click Change Icon… → Browse… → choose your matching “Empty” .ico file → click OK."},{"@type":"HowToStep","position":9,"name":"Apply and verify","text":"Click Apply → OK. If the Desktop icon still shows the old artwork, right-click the Desktop and choose Refresh (or press F5)."}]},{"@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do .ico packs work on Windows 11 24H2 and 25H2?","acceptedAnswer":{"@type":"Answer","text":"Yes. Standard multi-size .ico files (16×16 through 256×256) work natively through Folder Properties → Customize → Change Icon on Windows 11 24H2, 25H2, and Windows 10."}},{"@type":"Question","name":"Why did my custom folder icon revert to the default yellow folder?","acceptedAnswer":{"@type":"Answer","text":"This usually happens when the source .ico file was moved, renamed, or deleted after applying. Keep your .ico files in a fixed path like D:\\Icons and re-apply if you relocated them."}},{"@type":"Question","name":"Does the Recycle Bin switch between empty and full icons automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes. When you set both Recycle Bin (empty) and Recycle Bin (full) inside Desktop icon settings, Windows 11 automatically toggles between them based on whether the bin contains deleted items."}},{"@type":"Question","name":"How do I fix blurry or stuck icons after changing them on Windows 11?","acceptedAnswer":{"@type":"Answer","text":"Press F5 to refresh, then run ie4uinit.exe -show. If stale icons still appear, rebuild the icon cache under %localappdata%\\Microsoft\\Windows\\Explorer and restart explorer.exe."}}]}]}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../../"><img src="../../assets/favicon.svg" alt="" width="30" height="30">Cozyicons</a>
+    <nav class="top" aria-label="Main navigation">
+      <a href="../../#packs">Packs</a>
+      <a href="../../guides/macos-tahoe-folder-icons/">Guides</a>
+      <a href="../../#buy">Stores</a>
+      <a class="lang" href="../../ja/guides/windows-11-folder-icons/" lang="ja">日本語</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="guide-hero">
+    <div class="wrap narrow">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../">Cozyicons</a>
+        <span aria-hidden="true">/</span>
+        <a href="../../#how-to">Guides</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Windows 11 24H2 / 25H2 · Guide</span>
+      </nav>
+      <p class="eyebrow">Windows 11 24H2 / 25H2 · Guide</p>
+      <h1>How to Change Folder &amp; Recycle Bin Icons on Windows 11 (24H2 / 25H2)</h1>
+      <div class="guide-meta">
+        <span>Updated December 26, 2026</span>
+        <span>Reading time: 4 min</span>
+        <span>Windows 11 24H2 / 25H2 &amp; Windows 10</span>
+      </div>
+      <div class="guide-bluf">
+        <span class="guide-bluf-label">Quick answer</span>
+        <p>To change a folder icon on Windows 11 24H2 or 25H2, right-click the folder, choose Properties, open the Customize tab, click Change Icon, and browse to a multi-size .ico file. For an auto-switching Recycle Bin, open Desktop icon settings and assign separate empty and full .ico files. Keep your icons in a permanent folder like D:\Icons.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="guide-main">
+    <div class="wrap narrow guide-article">
+      <section>
+        <h2>How do you change a folder icon on Windows 11 24H2 / 25H2?</h2>
+        <p>Windows 11 uses a hidden desktop.ini reference inside each customized folder, so storing your .ico files in a permanent path prevents broken icons later.</p>
+        <ol class="step-list">
+          <li><strong>Move your .ico folder to a permanent path</strong><span>Unzip your pack and copy the ico folder somewhere you will never rename or delete — for example D:\Icons\Cozyicons or C:\Users\YourName\Pictures\Icons.</span></li>
+          <li><strong>Open folder Properties</strong><span>Right-click the folder you want to customize and choose Properties. (On Windows 11, you can press Alt + Enter after selecting the folder to open it faster.)</span></li>
+          <li><strong>Open the Customize tab → Change Icon</strong><span>Switch to the Customize tab at the top of the Properties dialog, then click the Change Icon… button near the bottom.</span></li>
+          <li><strong>Browse to your .ico file</strong><span>Click Browse…, select your multi-size .ico file (16–256px recommended), then click Open → OK → Apply → OK.</span></li>
+          <li><strong>Refresh File Explorer if needed</strong><span>Click an empty spot on the Desktop or inside Explorer and press F5 if the icon does not swap right away.</span></li>
+        </ol>
+        <p class="note-box">Important: Do not move or delete the .ico file after applying it. If the folder sits inside OneDrive, make sure the .ico directory itself stays local (“Always keep on this device”) rather than cloud-only.</p>
+      </section>
+
+      <section>
+        <h2>How do you set auto-switching empty and full Recycle Bin icons?</h2>
+        <p>Unlike macOS, Windows 11 natively supports separate empty and full Recycle Bin icons and switches between them automatically as soon as you delete a file or empty the bin.</p>
+        <ol class="step-list">
+          <li><strong>Open Desktop icon settings</strong><span>Open Settings (Win + I) → Personalization → Themes → scroll to Related settings and click Desktop icon settings.</span></li>
+          <li><strong>Assign the Full icon</strong><span>Select Recycle Bin (full) → click Change Icon… → Browse… → choose your matching “Full” .ico file → click OK.</span></li>
+          <li><strong>Assign the Empty icon</strong><span>Select Recycle Bin (empty) → click Change Icon… → Browse… → choose your matching “Empty” .ico file → click OK.</span></li>
+          <li><strong>Apply and verify</strong><span>Click Apply → OK. If the Desktop icon still shows the old artwork, right-click the Desktop and choose Refresh (or press F5).</span></li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>How do you reset the Windows 11 24H2 / 25H2 icon cache if icons glitch?</h2>
+        <p>After a Windows 11 24H2/25H2 cumulative update or repeated icon swaps, Explorer occasionally serves blurry or stale thumbnails. Start with the quick refresh command first; only rebuild the database if stale icons persist.</p>
+        <div class="cmd-block"><code>ie4uinit.exe -show</code></div>
+        <p>If ie4uinit does not clear the glitch, run these commands in Command Prompt (Admin or standard user) to restart Explorer and rebuild the icon cache files cleanly:</p>
+        <div class="cmd-block"><code>taskkill /f /im explorer.exe
+del /a /q &quot;%localappdata%\IconCache.db&quot;
+del /a /f /q &quot;%localappdata%\Microsoft\Windows\Explorer\iconcache*&quot;
+start explorer.exe</code></div>
+        <p class="note-box">If you ever see a permission error on an iconcache file, close background File Explorer windows or reboot once after deleting the cache — Windows automatically regenerates fresh files on login.</p>
+      </section>
+      <section>
+        <h2>Frequently asked questions</h2>
+        <div class="faq-list">
+          <div class="faq"><h3>Do .ico packs work on Windows 11 24H2 and 25H2?</h3><p>Yes. Standard multi-size .ico files (16×16 through 256×256) work natively through Folder Properties → Customize → Change Icon on Windows 11 24H2, 25H2, and Windows 10.</p></div>
+          <div class="faq"><h3>Why did my custom folder icon revert to the default yellow folder?</h3><p>This usually happens when the source .ico file was moved, renamed, or deleted after applying. Keep your .ico files in a fixed path like D:\Icons and re-apply if you relocated them.</p></div>
+          <div class="faq"><h3>Does the Recycle Bin switch between empty and full icons automatically?</h3><p>Yes. When you set both Recycle Bin (empty) and Recycle Bin (full) inside Desktop icon settings, Windows 11 automatically toggles between them based on whether the bin contains deleted items.</p></div>
+          <div class="faq"><h3>How do I fix blurry or stuck icons after changing them on Windows 11?</h3><p>Press F5 to refresh, then run ie4uinit.exe -show. If stale icons still appear, rebuild the icon cache under %localappdata%\Microsoft\Windows\Explorer and restart explorer.exe.</p></div>
+        </div>
+      </section>
+
+      <section class="guide-cta">
+        <span class="cta-eyebrow">Cozyicons · 8 packs · 96 original icons</span>
+        <h2>Ready to replace default folders with a cohesive set?</h2>
+        <p>Every Cozyicons pack includes 8 folder icons + 4 matching trash bins (empty &amp; full) in 1024×1024 transparent PNG, native macOS .icns, and multi-size Windows .ico — plus an EN/CN quick-start guide.</p>
+        <p class="planned-note">Coming soon: a free starter sample pack and an all-in-one Mega Bundle (planned — pricing to be announced).</p>
+        <div class="guide-cta-actions">
+          <a class="hub" href="https://zoybzo.github.io/cozyicons/">Browse all 8 packs</a>
+          <a class="primary" href="https://payhip.com/cozyicons" target="_blank" rel="noopener">Payhip · Global · $3.99</a>
+          <a href="https://hadequing.gumroad.com/" target="_blank" rel="noopener">Gumroad · Global · $3.99</a>
+          <a href="https://ko-fi.com/cozyicons/shop" target="_blank" rel="noopener">Ko-fi · Global · $3.99+</a>
+          <a href="https://cozyicons.booth.pm/" target="_blank" rel="noopener">BOOTH · Japan · ¥500</a>
+          <a href="https://www.goofish.com/item?id=1109302803678" target="_blank" rel="noopener">Xianyu 闲鱼 · China · ¥2.99</a>
+        </div>
+      </section>
+
+      <section>
+        <h2>More desktop customization guides</h2>
+        <div class="other-guides">
+          <a class="other-guide-card" href="../../guides/macos-tahoe-folder-icons/">
+            <small>macOS 26 Tahoe</small>
+            <strong>macOS Tahoe 26+ Folder Icons</strong>
+          </a>
+          <a class="other-guide-card" href="../../guides/windows-11-folder-icons/">
+            <small>Windows 11 24H2 / 25H2</small>
+            <strong>Windows 11 24H2/25H2 Folder Icons</strong>
+          </a>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-row">
+      <p>© 2026 Cozyicons · Original folder icons for Mac &amp; Windows by Trurl’s Super Base</p>
+      <p class="langs"><a href="../../guides/windows-11-folder-icons/" aria-current="page">English</a> · <a href="../../ja/guides/windows-11-folder-icons/">日本語</a> · <a href="../../zh/guides/windows-11-folder-icons/">中文</a></p>
+    </div>
+    <div class="footer-guides-strip">
+      <strong>Guides:</strong>
+      <a href="../../guides/macos-tahoe-folder-icons/">macOS Tahoe 26+ Folder Icons</a>
+      <a href="../../guides/windows-11-folder-icons/">Windows 11 24H2/25H2 Folder Icons</a>
+      <a href="../../">Browse all 8 packs</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

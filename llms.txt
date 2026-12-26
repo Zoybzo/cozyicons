@@ -36,3 +36,15 @@ Key facts:
 - [English](https://zoybzo.github.io/cozyicons/)
 - [日本語](https://zoybzo.github.io/cozyicons/ja/)
 - [中文](https://zoybzo.github.io/cozyicons/zh/)
+
+## Guides
+- [How to Change Folder Icons on macOS Tahoe 26+ (EN)](https://zoybzo.github.io/cozyicons/guides/macos-tahoe-folder-icons/): Step-by-step .icns Get Info guide, built-in Customize Folder colors/emoji vs custom icon packs comparison, Finder refresh, and Trash icon note.
+- [macOS Tahoe 26+ でフォルダアイコンを変更する方法 (JA)](https://zoybzo.github.io/cozyicons/ja/guides/macos-tahoe-folder-icons/): .icns の設定手順、標準「フォルダをカスタマイズ」とオリジナルパックの比較、復元とゴミ箱アイコンの解説。
+- [macOS Tahoe 26+ 怎么更换文件夹图标 (ZH)](https://zoybzo.github.io/cozyicons/zh/guides/macos-tahoe-folder-icons/): .icns 更换步骤、自带「自定义文件夹」与原创图标包对比、图标不刷新与废纸篓说明。
+- [How to Change Folder & Recycle Bin Icons on Windows 11 24H2/25H2 (EN)](https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/): .ico folder setup, auto-switching empty/full Recycle Bin configuration, and Windows 11 24H2/25H2 icon cache reset commands.
+- [Windows 11（24H2/25H2）でフォルダ＆ゴミ箱アイコンを変更する方法 (JA)](https://zoybzo.github.io/cozyicons/ja/guides/windows-11-folder-icons/): .ico の設定手順、ごみ箱の空・満自動切替、アイコンキャッシュ修復コマンド。
+- [Windows 11（24H2/25H2）更换文件夹与回收站图标教程 (ZH)](https://zoybzo.github.io/cozyicons/zh/guides/windows-11-folder-icons/): .ico 设置、回收站空满自动切换与图标缓存重置命令。
+
+## Planned Offerings (Not Yet Live)
+- Free Sample Pack (planned): a small starter sampler to test .icns/.ico fit before purchasing a full pack.
+- All-in-One Mega Bundle (planned): all 8 packs / 96 icons in one discounted bundle (final pricing and launch date to be announced).
