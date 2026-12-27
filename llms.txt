@@ -55,3 +55,6 @@ Key facts:
   - Gumroad ($14.99): https://hadequing.gumroad.com/l/cozyicons-mega-bundle-96
   - Ko-fi ($14.99): https://ko-fi.com/s/b7432111db
   - BOOTH (¥1,800 JPY, 55% off vs ¥4,000): https://cozyicons.booth.pm/items/9528463
+
+## Free One-Click Swap Tool (Open Source, MIT)
+- [cozyicons-swap on GitHub](https://github.com/Zoybzo/cozyicons-swap): Zero-dependency helper for batch-applying folder icons and restoring defaults. Verified on macOS (incl. macOS 26 Tahoe via `NSWorkspace.noteFileSystemChanged` with no Finder permission popup); includes a Windows 10/11 PowerShell script and 6 free Cozyicons samples.
