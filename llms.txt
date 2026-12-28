@@ -1,14 +1,42 @@
 # Cozyicons
 
-> Cozyicons is an independent icon studio by Trurl’s Super Base that designs original folder icons and matching trash bin icons for macOS and Windows. Every pack contains 12 icons (8 folders + 4 matching trash bins) in 1024×1024 transparent PNG, native macOS .icns and multi-size Windows .ico, plus an EN/CN quick-start guide.
+> Cozyicons is an independent icon studio by Trurl’s Super Base that designs original desktop icons for macOS and Windows: 8 folder icon packs (96 icons), dynamic cursors, Stream Deck icon packs, and app icons with 4K wallpapers. The hub is available in English, 日本語 and 中文.
 
 Key facts:
-- 8 packs, 96 original icons in total.
-- Each pack: 12 icons — 8 folder icons + 4 matching trash bin icons (2 designs, empty and full).
-- Formats per icon: 1024×1024 transparent PNG, macOS .icns (16–1024 retina), Windows .ico (16–256 multi-size).
-- Price: US$3.99 (Payhip, Gumroad, Ko-fi), ¥500 (BOOTH). Instant digital download; no physical item.
-- Works on macOS 26 Tahoe and other modern macOS versions, plus Windows 10 and 11, with built-in system features only (no extra apps).
-- License: personal desktop customization only; no resale, redistribution or commercial use.
+- Folder line: 8 packs, 96 original icons (12 per pack: 8 folders + 4 matching trash bins), US$3.99 on Payhip/Gumroad/Ko-fi and ¥500 on BOOTH.
+- Dynamic Cursors (BOOTH exclusive): 17 cursor states per set (34 in the Duo Bundle); Windows .cur/.ani with one-click Install.inf + Uninstall.bat; macOS .cape with a macOS 26 Tahoe compatibility note; animated GIF previews; trilingual README-Install-Guide.txt with plain English file names. ¥500 per set, Duo Bundle ¥800.
+- Stream Deck Icon Packs (BOOTH exclusive): 28 icons + 6 looping 16-frame animated GIFs per set (56 + 12 in the Duo Bundle); standard .streamDeckIconPack double-click import; PNG-144 / PNG-288 / GIF-Animated folders; license.txt (streaming use allowed); trilingual README-Install-Guide.txt. ¥900 per set, Duo Bundle ¥1,500.
+- App Icons + 4K Wallpapers (Payhip, Gumroad and Ko-fi only): 28 app icons + 2× 4K wallpapers per set (Liquid Cozy, Winter Cozy Felt) at US$4.99; Full Desk Bundle (56 app icons + 4× 4K wallpapers + 34 cursor states + 56 Stream Deck icons + 12 animated GIFs + 3 posters + guide) at US$9.99. 1024×1024 transparent PNG + macOS .icns + Windows .ico; original illustrated & 3D artworks; trilingual README-Install-Guide.txt (macOS Tahoe / Windows 11 / iOS Shortcuts).
+- Channels: folder packs on Payhip, Gumroad, Ko-fi and BOOTH; dynamic cursors and Stream Deck packs on BOOTH only; app icons and 4K wallpapers on Payhip, Gumroad and Ko-fi only.
+- Instant digital downloads; no physical item. License: personal desktop customization only; no resale, redistribution or commercial use.
+
+## New product lines (Live)
+### Dynamic Cursors (BOOTH exclusive)
+Animated desktop cursors with hand-painted warmth. Each set includes 17 cursor states — normal arrow, help, working, busy, precision, text, handwriting, unavailable, resize and more.
+- Cat Paw Cursors — ¥500: Warm orange tabby paw pads in a soft cream palette — 17 cursor states. 17 cursor states · Windows .cur/.ani · macOS .cape · Install.inf & Uninstall.bat.
+  - Buy: BOOTH: https://cozyicons.booth.pm/items/9541309
+- Winter Cozy Cursors — ¥500: Chunky knit, latte steam and a tiny beanie — 17 cozy winter cursor states. 17 cursor states · Windows .cur/.ani · macOS .cape · Install.inf & Uninstall.bat.
+  - Buy: BOOTH: https://cozyicons.booth.pm/items/9541317
+- Duo Bundle — 2 Cursor Sets — ¥800: Both cursor sets together — 34 states for one cozy desk. Cat Paw + Winter Cozy · 34 cursor states · all installers included.
+  - Buy: BOOTH: https://cozyicons.booth.pm/items/9541326
+
+### Stream Deck Icon Packs (BOOTH exclusive)
+Streamer-key icons with handmade texture, made for Elgato Stream Deck. Each pack contains 28 icons plus 6 looping 16-frame animated GIFs ready for live keys.
+- Winter Cozy Stream Deck Pack — ¥900: Chunky felt-embroidery keys in oat, terracotta & pine — 28 icons + 6 animated GIFs. 28 icons · 6 looping 16-frame GIFs · PNG-144 / PNG-288 / GIF-Animated · .streamDeckIconPack.
+  - Buy: BOOTH: https://cozyicons.booth.pm/items/9541333
+- Tactile Retro Stream Deck Pack — ¥900: Chunky vintage PBT keycaps in cocoa, sage & mustard — 28 icons + 6 animated GIFs. 28 icons · 6 looping 16-frame GIFs · PNG-144 / PNG-288 / GIF-Animated · .streamDeckIconPack.
+  - Buy: BOOTH: https://cozyicons.booth.pm/items/9541345
+- Duo Bundle — 2 Stream Deck Sets — ¥1,500: Both Stream Deck sets — 56 icons + 12 animated GIFs. 56 icons · 12 looping 16-frame GIFs · PNG-144 / PNG-288 / GIF-Animated · .streamDeckIconPack.
+  - Buy: BOOTH: https://cozyicons.booth.pm/items/9541362
+
+### App Icons & 4K Wallpapers (Payhip · Gumroad · Ko-fi)
+Original illustrated & 3D artworks for macOS and Windows app icons, paired with 4K wallpapers that match your whole desktop.
+- Liquid Cozy App Icons + 4K Wallpapers — $4.99: 28 warm Liquid Glass app icons + 2 matching 4K wallpapers (Amber Frost, Sage Glass). 28 app icons · 2× 4K wallpapers (3840×2160) · PNG / .icns / .ico.
+  - Buy: Payhip: https://payhip.com/b/RF8uh · Gumroad: https://hadequing.gumroad.com/l/cozy-liquid-glass-app-icons · Ko-fi: https://ko-fi.com/s/bad2f149de
+- Winter Cozy Felt App Icons + 4K Wallpapers — $4.99: 28 hand-stitched wool-felt app icons + 2 matching 4K wallpapers (Oat Paper, Cocoa Dusk). 28 app icons · 2× 4K wallpapers (3840×2160) · PNG / .icns / .ico.
+  - Buy: Payhip: https://payhip.com/b/2GST8 · Gumroad: https://hadequing.gumroad.com/l/winter-cozy-felt-app-icons · Ko-fi: https://ko-fi.com/s/f2a0b8db3e
+- Full Desk Bundle — $9.99: The complete desk set: 56 app icons, 4× 4K wallpapers, 34 cursor states, 56 Stream Deck icons, 12 animated GIFs, 3 posters and a guide. 56 app icons · 4× 4K wallpapers · 34 cursor states · 56 Stream Deck icons · 12 GIFs · 3 posters · guide.
+  - Buy: Payhip: https://payhip.com/b/LXU3e · Gumroad: https://hadequing.gumroad.com/l/cozyicons-full-desk-bundle · Ko-fi: https://ko-fi.com/s/6b19281e12
 
 ## Packs
 - [Iced Cafe Glass](https://payhip.com/b/6esd3): Frosted glass sodas, matcha lattes and iced coffee turned into translucent folder icons with matching empty/full bins. Folders: Iced Lemon Cola, Iced Matcha Latte, Strawberry Soda, Coconut Americano, Peach Oolong, Blue Citrus Fizz, Caramel Pudding Latte, Grape Soda. Bins: Frosted Bin Empty, Frosted Bin Full, Matcha Bin Empty, Matcha Bin Full.
@@ -21,15 +49,23 @@ Key facts:
 - [Capybara Yuzu Spa](https://payhip.com/b/PwgR1): Matte silicone capybaras soaking in yuzu onsen with towels, hoods and cherries — calm, squishy, cozy. Folders: Yuzu Spa (Matcha), Onsen Towel (Mist Blue), Work Mode Glasses (Caramel), Cherry (Berry Pink), Sheep Hood (Cream), Bee Hood (Honey), Bunny Hood (Lavender), Frog Hood (Mint). Bins: Caramel Bin Empty, Caramel Bin Full, Matcha Bin Empty, Matcha Bin Full.
 
 ## How to install
-- Mac: unzip → select the folder → press Command + I (Get Info) → drag the .icns file onto the small folder icon at the top-left of the Info window. To undo, select the small icon and press Delete.
-- Windows 11/10: unzip → right-click the folder → Properties → Customize → Change Icon → Browse → choose the .ico file → OK → Apply. Recycle Bin: Settings → Personalization → Themes → Desktop icon settings → set the empty and full icons separately.
+- Folder icons — Mac: unzip → select the folder → press Command + I (Get Info) → drag the .icns file onto the small folder icon at the top-left of the Info window. To undo, select the small icon and press Delete.
+- Folder icons — Windows 11/10: unzip → right-click the folder → Properties → Customize → Change Icon → Browse → choose the .ico file → OK → Apply. Recycle Bin: Settings → Personalization → Themes → Desktop icon settings → set the empty and full icons separately.
 - On Mac there is no built-in Trash icon swap; the included bin icons can be used as custom folder or app icons.
+- Dynamic cursors — Windows: run the included Install.inf (or right-click and Install); Uninstall.bat restores defaults. macOS: install the .cape cursor set (see the macOS 26 Tahoe compatibility note inside the pack).
+- Stream Deck — double-click the .streamDeckIconPack to import; PNG-144, PNG-288 and GIF-Animated folders are included for manual use.
+- App icons — use the 1024×1024 transparent PNG, macOS .icns or Windows .ico files; the trilingual README-Install-Guide.txt covers macOS Tahoe, Windows 11 and iOS Shortcuts.
 
 ## Stores
-- Payhip (global, $3.99): https://payhip.com/cozyicons
-- Gumroad (global, $3.99): https://hadequing.gumroad.com/
-- Ko-fi (global, $3.99+): https://ko-fi.com/cozyicons/shop
-- BOOTH (Japan, ¥500): https://cozyicons.booth.pm/
+- Payhip (global, folder packs $3.99; app icons & wallpapers $4.99–$9.99): https://payhip.com/cozyicons
+- Gumroad (global, folder packs $3.99; app icons & wallpapers $4.99–$9.99): https://hadequing.gumroad.com/
+- Ko-fi (global, folder packs $3.99+; app icons & wallpapers $4.99–$9.99): https://ko-fi.com/cozyicons/shop
+- BOOTH (Japan, folder packs ¥500; dynamic cursors ¥500–¥800; Stream Deck icon packs ¥900–¥1,500): https://cozyicons.booth.pm/
+
+## Languages
+- English: folder icons, dynamic cursors, Stream Deck icon packs, and app icons + 4K wallpapers — https://zoybzo.github.io/cozyicons/
+- 日本語：フォルダアイコン、ダイナミックカーソル、Stream Deck アイコンパック、アプリアイコン＋4K壁紙 — https://zoybzo.github.io/cozyicons/ja/
+- 中文：文件夹图标、动态鼠标指针、Stream Deck 主播按键图标、App 图标 + 4K 壁纸 — https://zoybzo.github.io/cozyicons/zh/
 
 ## Pages
 - [English](https://zoybzo.github.io/cozyicons/)
