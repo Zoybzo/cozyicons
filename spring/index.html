@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-backdrop="eve-night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="春宵暖灯 · Hearth Lantern CNY — 放烟花、点灯笼、贴春联的 Cozy 春节桌面工坊">
+  <title>春宵暖灯 · 春节 Cozy 桌面工坊</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============================ Backdrop worlds ============================ -->
+  <div id="backdrop" aria-hidden="true">
+    <div class="bd-layer bd-eve">
+      <div class="eve-moon"></div>
+      <div class="eve-horizon"></div>
+      <svg class="eve-roofs" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path class="roof-back" d="M0 300 L0 208 L80 200 L128 170 Q150 166 168 176 L210 206 L300 210 L336 180 Q360 168 390 180 L430 214 L520 216 L560 178 Q600 160 640 180 L700 220 L760 222 L800 192 L880 188 L920 160 Q950 148 982 162 L1030 196 L1120 198 L1160 166 Q1200 148 1240 168 L1300 200 L1440 190 L1440 300 Z"/>
+        <path class="roof-rim" d="M80 200 L128 170 Q150 166 168 176 M336 180 Q360 168 390 180 M560 178 Q600 160 640 180 M920 160 Q950 148 982 162 M1160 166 Q1200 148 1240 168"/>
+        <path class="roof-front" d="M0 300 L0 252 L120 246 L170 216 Q200 206 232 222 L276 250 L430 254 L480 228 L560 226 L620 250 L800 256 L860 232 Q900 220 940 236 L992 260 L1150 256 L1200 226 Q1230 214 1262 230 L1310 258 L1440 252 L1440 300 Z"/>
+        <path class="roof-eave" d="M170 216 Q200 206 232 222 M860 232 Q900 220 940 236 M1200 226 Q1230 214 1262 230"/>
+      </svg>
+      <div class="eve-lights"></div>
+    </div>
+    <div class="bd-layer bd-window">
+      <div class="win-sun"></div>
+      <div class="win-bokeh"></div>
+      <i class="win-mullion v v1"></i>
+      <i class="win-mullion v v2"></i>
+      <i class="win-mullion h h1"></i>
+      <i class="win-mullion h h2"></i>
+      <div class="win-frame"></div>
+    </div>
+    <div class="bd-layer bd-paper">
+      <div class="paper-frame"></div>
+    </div>
+    <div class="bd-vignette"></div>
+  </div>
+
+  <!-- ============================ Fireworks canvas ============================ -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============================ Lantern cord & layer ============================ -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="cord-gold-grad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#F7E6B8"/>
+        <stop offset="0.5" stop-color="#D4A853"/>
+        <stop offset="1" stop-color="#A97C32"/>
+      </linearGradient>
+    </defs>
+  </svg>
+  <svg id="lantern-cord" aria-hidden="true" focusable="false"></svg>
+  <div id="lantern-layer" aria-label="悬挂灯笼"></div>
+
+  <!-- ============================ Simulated macOS desktop ============================ -->
+  <div id="desktop">
+    <div id="desktop-icons" aria-label="桌面图标"></div>
+  </div>
+
+  <!-- ============================ Couplets composition ============================ -->
+  <div id="couplet-layer" data-palette="vermilion" data-ink="gold" aria-label="春联与窗花"></div>
+
+  <!-- ============================ Transient popups ============================ -->
+  <div id="floaty-layer" class="floaty-layer" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============================ Dock ============================ -->
+  <nav id="dock" aria-label="Dock 应用栏">
+    <div id="dock-inner"></div>
+  </nav>
+
+  <!-- ============================ Floating pill & drawer ============================ -->
+  <button id="drawer-pill" class="drawer-pill" type="button" aria-expanded="false" aria-controls="drawer" title="打开春节工坊">
+    <span class="pill-glyph" aria-hidden="true">🏮</span>
+    <span class="pill-label">春节工坊</span>
+    <span class="pill-chev" aria-hidden="true">‹</span>
+  </button>
+
+  <aside id="drawer" class="drawer" role="dialog" aria-label="春节工坊控制台" aria-hidden="true">
+    <header class="drawer-head">
+      <div class="drawer-title">
+        <strong>春宵暖灯</strong>
+        <small>Hearth Lantern · CNY Cozy Studio</small>
+      </div>
+      <button id="drawer-close" class="icon-btn" type="button" aria-label="收起控制台">✕</button>
+    </header>
+
+    <div class="drawer-quick">
+      <button id="btn-show" class="quick-btn primary" type="button" title="点亮灯笼、贴好春联，并播放 12 秒烟花终章">🎉 一键拜年秀</button>
+      <button id="btn-sound" class="quick-btn" type="button" title="开启 / 关闭合成音效">🔇 音效</button>
+      <button id="btn-snapshot" class="quick-btn" type="button" title="合成当前画面并保存为 PNG">📸 保存截图</button>
+    </div>
+
+    <div class="drawer-tabs" role="tablist" aria-label="工坊分区">
+      <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="fireworks">烟花</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="lanterns">灯笼</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="couplets">春联</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="desktop">桌面与导出</button>
+    </div>
+
+    <div class="drawer-body">
+      <!-- ---------------- Fireworks ---------------- -->
+      <section class="tab-panel is-active" data-panel="fireworks" role="tabpanel">
+        <p class="panel-note">
+          点击夜空任意处发射烟花，按住并拖动可以连发；按 <strong>空格键</strong> 在中央放一枚庆祝礼花。每次绽放都会轻轻带动附近的灯笼。
+        </p>
+        <div class="card">
+          <div class="row">
+            <span class="row-label">自动烟花秀<small>错落有致的节奏，不会刷屏</small></span>
+            <label class="switch" aria-label="自动烟花秀开关">
+              <input id="sw-auto" type="checkbox">
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+        <div class="section-title">花型试放</div>
+        <div class="chip-row" role="group" aria-label="烟花花型">
+          <button class="shell-chip is-active" type="button" data-shell="willow">金柳</button>
+          <button class="shell-chip" type="button" data-shell="peony">牡丹</button>
+          <button class="shell-chip" type="button" data-shell="chrysanthemum">菊花</button>
+          <button class="shell-chip" type="button" data-shell="double-ring">双环</button>
+          <button class="shell-chip" type="button" data-shell="blessing">福光彩蛋</button>
+        </div>
+        <div class="btn-row" style="margin-top:10px">
+          <button id="btn-random-shell" class="ghost-btn" type="button">🎲 随机一发</button>
+        </div>
+        <p class="panel-hint">金柳垂丝、牡丹团圆、菊花利落、双环交辉、福光彩蛋藏着小小金色祝福——在夜空里慢慢试。</p>
+      </section>
+
+      <!-- ---------------- Lanterns ---------------- -->
+      <section class="tab-panel" data-panel="lanterns" role="tabpanel">
+        <p class="panel-note">
+          划过灯笼可轻拂，拖住并松手能荡起秋千；轻点灯笼可切换点亮 / 熄灭。双击或长拖都不影响它们的阻尼摆动。
+        </p>
+        <div class="btn-row">
+          <button id="btn-light-all" class="ghost-btn" type="button">一键全亮</button>
+          <button id="btn-stagger" class="ghost-btn" type="button">错落点亮</button>
+          <button id="btn-dim-all" class="ghost-btn" type="button">全部熄灭</button>
+        </div>
+        <div class="section-title">灯笼款式</div>
+        <div class="chip-row" id="style-chips" role="group" aria-label="灯笼款式">
+          <button class="style-chip" type="button" data-style="palace">宫灯</button>
+          <button class="style-chip" type="button" data-style="round">圆灯</button>
+          <button class="style-chip" type="button" data-style="persimmon">柿柿如意</button>
+          <button class="style-chip" type="button" data-style="carousel">走马灯</button>
+        </div>
+        <div class="section-title">风与数量</div>
+        <div class="card">
+          <div class="row">
+            <span class="row-label">微风强度<small>轻轻吹拂，或让它们摇得更欢</small></span>
+            <span class="row-val" id="wind-val">45</span>
+          </div>
+          <div class="row">
+            <input id="wind-range" type="range" min="0" max="100" value="45" aria-label="微风强度">
+          </div>
+          <div class="row" style="margin-top:12px">
+            <span class="row-label">灯笼数量<small>左右对称悬挂在金色灯绳上</small></span>
+            <div class="chip-row" id="count-btns" role="group" aria-label="灯笼数量">
+              <button class="count-btn" type="button" data-count="4">4</button>
+              <button class="count-btn is-active" type="button" data-count="6">6</button>
+              <button class="count-btn" type="button" data-count="8">8</button>
+            </div>
+          </div>
+        </div>
+        <div class="status-line" id="lantern-status">6 盏灯笼静静垂着，等你点亮。</div>
+      </section>
+
+      <!-- ---------------- Couplets ---------------- -->
+      <section class="tab-panel" data-panel="couplets" role="tabpanel">
+        <div class="section-title">春联预设</div>
+        <div class="preset-grid" id="preset-grid" role="group" aria-label="春联预设"></div>
+        <div class="btn-row" style="margin-top:10px">
+          <button id="btn-snap" class="ghost-btn" type="button">一键归位</button>
+          <button id="btn-visible" class="ghost-btn" type="button">隐藏春联</button>
+          <button id="btn-invert" class="ghost-btn" type="button">翻正福字</button>
+        </div>
+
+        <div class="section-title">自己写一副</div>
+        <div class="card" id="editor-card">
+          <label class="field">
+            <span>横批</span>
+            <input id="inp-lintel" type="text" maxlength="12" autocomplete="off" spellcheck="false" placeholder="春宵暖灯">
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>上联（右）</span>
+              <input id="inp-upper" type="text" maxlength="16" autocomplete="off" spellcheck="false" placeholder="灯火可亲岁岁安">
+            </label>
+            <label class="field">
+              <span>下联（左）</span>
+              <input id="inp-lower" type="text" maxlength="16" autocomplete="off" spellcheck="false" placeholder="山河无恙年年暖">
+            </label>
+          </div>
+          <label class="field field-fu">
+            <span>门心（单字）</span>
+            <input id="inp-fu" type="text" maxlength="1" autocomplete="off" spellcheck="false" placeholder="福">
+          </label>
+        </div>
+
+        <div class="section-title">纸色与墨色</div>
+        <div class="card">
+          <div class="palette-row" role="group" aria-label="春联纸色">
+            <button class="palette-chip is-active" type="button" data-palette="vermilion"><i class="swatch sw-vermilion"></i>朱砂红</button>
+            <button class="palette-chip" type="button" data-palette="crimson"><i class="swatch sw-crimson"></i>洒金绛红</button>
+            <button class="palette-chip" type="button" data-palette="cream"><i class="swatch sw-cream"></i>暖白宣纸</button>
+          </div>
+          <div class="ink-row" style="margin-top:9px" role="group" aria-label="春联墨色">
+            <button class="ink-chip is-active" type="button" data-ink="gold"><i class="swatch sw-gold"></i>哑光香槟金</button>
+            <button class="ink-chip" type="button" data-ink="ink"><i class="swatch sw-ink"></i>松烟浓墨</button>
+          </div>
+        </div>
+
+        <div class="btn-row" style="margin-top:10px">
+          <button id="btn-reset" class="ghost-btn danger" type="button">重置默认</button>
+        </div>
+        <p class="panel-hint">拖动任意一副春联或窗花自由摆放，松手时靠近原位会自动吸附；双击倒「福」可以翻正 / 倒贴。自定义文字与位置会自动保存在本机。</p>
+      </section>
+
+      <!-- ---------------- Desktop & export ---------------- -->
+      <section class="tab-panel" data-panel="desktop" role="tabpanel">
+        <div class="hide-in-overlay">
+          <div class="section-title">桌面背景</div>
+          <div class="bd-grid" role="group" aria-label="桌面背景">
+            <button class="bd-btn is-active" type="button" data-backdrop-btn="eve-night">
+              <span class="bd-thumb thumb-eve"></span>
+              除夕暖夜
+            </button>
+            <button class="bd-btn" type="button" data-backdrop-btn="warm-window">
+              <span class="bd-thumb thumb-window"></span>
+              暖日窗棂
+            </button>
+            <button class="bd-btn" type="button" data-backdrop-btn="rice-paper">
+              <span class="bd-thumb thumb-paper"></span>
+              宣纸极简
+            </button>
+          </div>
+        </div>
+
+        <div class="section-title">导出与分享</div>
+        <div class="card">
+          <div class="row">
+            <span class="row-label">保存当前画面<small>背景 + 灯笼 + 春联 + 烟花合成为高清 PNG</small></span>
+          </div>
+          <div class="btn-row" style="margin-top:10px">
+            <button id="btn-snapshot-2" class="ghost-btn" type="button">📸 保存截图</button>
+          </div>
+        </div>
+
+        <div class="section-title">桌面悬浮层</div>
+        <p class="panel-note" style="margin-bottom:8px">
+          想让灯笼和烟花浮在真正的 macOS 桌面上？在终端运行本目录的 <code>./run-desktop.sh</code>，会编译并打开透明悬浮层（同一套 <code>?mode=overlay</code> 页面）。菜单栏的 🏮 可切换「穿透点击」与「显示 / 隐藏」。
+        </p>
+        <div class="status-line">快捷键：空格 放礼花 · Esc 收起工坊 · 双击倒福翻面</div>
+      </section>
+    </div>
+
+    <footer class="drawer-foot">
+      <span>所有灯光、烟花与声音都在本机生成，离线可用。</span>
+      <span class="foot-mark">灯火可亲 · 岁岁安</span>
+    </footer>
+  </aside>
+
+  <script src="audio.js"></script>
+  <script src="fireworks.js"></script>
+  <script src="lanterns.js"></script>
+  <script src="couplets.js"></script>
+  <script src="app.js"></script>
+
+<a href="https://zoybzo.github.io/cozyicons/#hearth-lantern" target="_blank" rel="noopener"
+   style="position:fixed;left:18px;bottom:18px;z-index:80;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:rgba(36,24,22,0.78);color:#F4DFAA;border:1px solid rgba(230,197,122,0.42);backdrop-filter:blur(10px);font:500 12.5px/1 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,0.32);">
+  <span>🎁 Get Full Pack · $4.99 / ¥500</span>
+</a>
+</body>
+</html>
