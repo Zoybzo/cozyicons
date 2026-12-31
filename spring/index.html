@@ -1,460 +1,420 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-backdrop="eve-night">
+<html lang="zh-CN" data-theme="morning">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="color-scheme" content="dark light">
-  <meta name="description" content="春宵暖灯 · Hearth Lantern CNY — 放烟花、点灯笼、贴春联的 Cozy 春节桌面工坊">
-  <title>春宵暖灯 · 春节 Cozy 桌面工坊</title>
-  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiM5RTFGMUEiLz48cmVjdCB4PSI5IiB5PSI5IiB3aWR0aD0iNDYiIGhlaWdodD0iNDYiIHJ4PSI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNFM0M2ODYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyIiB5PSI0NCIgZm9udC1zaXplPSIzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI0Y1RTFBNCIgZm9udC1mYW1pbHk9InNlcmlmIj7mmKU8L3RleHQ+PC9zdmc+">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="初一暖阳桌搭 + 跨年烟花夜 — Cozyicons 2027 春节桌面套装">
+  <title>初一暖阳 · Cozyicons 2027 春节桌搭</title>
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2NCA2NCc+PHJlY3Qgd2lkdGg9JzY0JyBoZWlnaHQ9JzY0JyByeD0nMTQnIGZpbGw9JyNGQ0Y4RjEnLz48Y2lyY2xlIGN4PSczMicgY3k9JzMyJyByPScxMicgZmlsbD0nI0U2QTk0QycvPjxnIHN0cm9rZT0nI0U2QTk0Qycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxwYXRoIGQ9J00zMiA4djZNMzIgNTB2Nk04IDMyaDZNNTAgMzJoNk0xNSAxNWw0LjIgNC4yTTQ0LjggNDQuOEw0OSA0OU00OSAxNWwtNC4yIDQuMk0xOS4yIDQ0LjhMMTUgNDknLz48L2c+PC9zdmc+">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <!-- ============================ Backdrop worlds ============================ -->
   <div id="backdrop" aria-hidden="true">
-    <!-- A. 除夕庭院夜幕 -->
-    <div class="bd-layer bd-eve">
-      <div class="eve-stars"></div>
-      <div class="eve-bokeh"></div>
-      <svg class="eve-mountains" viewBox="0 0 1440 460" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <defs>
-          <linearGradient id="eve-mtn-fade" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#fff" stop-opacity="1"/>
-            <stop offset="0.72" stop-color="#fff" stop-opacity="0.9"/>
-            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-          </linearGradient>
-          <mask id="eve-mtn-mask">
-            <rect x="0" y="0" width="1440" height="460" fill="url(#eve-mtn-fade)"/>
-          </mask>
-        </defs>
-        <g mask="url(#eve-mtn-mask)">
-          <path class="mtn-far" d="M0 460 L0 262 C 90 236, 168 196, 252 206 C 338 216, 392 270, 470 262 C 560 252, 622 172, 720 168 C 812 164, 880 238, 964 244 C 1058 250, 1128 190, 1216 192 C 1304 194, 1376 236, 1440 254 L1440 460 Z"/>
-          <path class="mtn-mid" d="M0 460 L0 322 C 108 300, 190 268, 284 284 C 380 300, 442 350, 548 340 C 650 330, 716 278, 812 286 C 912 294, 976 344, 1074 336 C 1172 328, 1262 280, 1344 288 C 1392 292, 1420 306, 1440 312 L1440 460 Z"/>
-          <path class="mtn-near" d="M0 460 L0 384 C 124 364, 236 342, 356 356 C 486 371, 580 404, 708 396 C 834 388, 940 348, 1064 356 C 1186 364, 1310 392, 1440 380 L1440 460 Z"/>
-        </g>
-      </svg>
-      <div class="eve-horizon"></div>
-      <div class="eve-haze"></div>
-      <svg class="plum-branch plum-eve" viewBox="0 0 480 320" aria-hidden="true" focusable="false">
-        <g class="plum-stem" fill="none" stroke="#0A0F17" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M-12 34 C 64 44, 118 58, 168 92 C 212 122, 236 158, 282 176 C 320 190, 356 192, 404 184" stroke-width="9" opacity="0.85"/>
-          <path d="M96 62 C 118 34, 142 18, 182 8" stroke-width="5" opacity="0.82"/>
-          <path d="M112 66 C 136 84, 164 96, 198 100" stroke-width="4" opacity="0.78"/>
-          <path d="M182 100 C 206 74, 234 54, 264 44" stroke-width="4.4" opacity="0.8"/>
-          <path d="M212 132 C 242 140, 266 152, 286 172" stroke-width="3.2" opacity="0.72"/>
-          <path d="M266 170 C 286 144, 310 126, 340 116" stroke-width="3.4" opacity="0.74"/>
-          <path d="M312 186 C 334 200, 356 206, 380 206" stroke-width="2.6" opacity="0.66"/>
-          <path d="M146 80 C 150 102, 156 118, 168 134" stroke-width="2.8" opacity="0.68"/>
-          <path d="M364 188 C 378 172, 394 160, 414 154" stroke-width="2.4" opacity="0.62"/>
-        </g>
-        <g class="plum-blooms">
-          <g class="plum-blossom" transform="translate(182 8)">
-            <circle r="13" fill="#D94A38" opacity="0.16"/>
-            <g fill="#D94A38">
-              <ellipse rx="4.2" ry="6.2" transform="rotate(0) translate(0 -7)"/>
-              <ellipse rx="4.2" ry="6.2" transform="rotate(72) translate(0 -7)"/>
-              <ellipse rx="4.2" ry="6.2" transform="rotate(144) translate(0 -7)"/>
-              <ellipse rx="4.2" ry="6.2" transform="rotate(216) translate(0 -7)"/>
-              <ellipse rx="4.2" ry="6.2" transform="rotate(288) translate(0 -7)"/>
-            </g>
-            <circle r="2.2" fill="#F2EAE0"/>
-          </g>
-          <g class="plum-blossom" transform="translate(264 44)">
-            <g fill="#F2EAE0" opacity="0.92">
-              <ellipse rx="3.6" ry="5.4" transform="rotate(0) translate(0 -6)"/>
-              <ellipse rx="3.6" ry="5.4" transform="rotate(72) translate(0 -6)"/>
-              <ellipse rx="3.6" ry="5.4" transform="rotate(144) translate(0 -6)"/>
-              <ellipse rx="3.6" ry="5.4" transform="rotate(216) translate(0 -6)"/>
-              <ellipse rx="3.6" ry="5.4" transform="rotate(288) translate(0 -6)"/>
-            </g>
-            <circle r="1.8" fill="#D94A38"/>
-          </g>
-          <g class="plum-blossom" transform="translate(198 100)">
-            <circle r="11" fill="#F2EAE0" opacity="0.12"/>
-            <g fill="#D94A38" opacity="0.95">
-              <ellipse rx="3.8" ry="5.6" transform="rotate(0) translate(0 -6.2)"/>
-              <ellipse rx="3.8" ry="5.6" transform="rotate(72) translate(0 -6.2)"/>
-              <ellipse rx="3.8" ry="5.6" transform="rotate(144) translate(0 -6.2)"/>
-              <ellipse rx="3.8" ry="5.6" transform="rotate(216) translate(0 -6.2)"/>
-              <ellipse rx="3.8" ry="5.6" transform="rotate(288) translate(0 -6.2)"/>
-            </g>
-            <circle r="2" fill="#F2EAE0"/>
-          </g>
-          <g class="plum-blossom" transform="translate(340 116)">
-            <g fill="#F2EAE0" opacity="0.88">
-              <ellipse rx="3.4" ry="5.2" transform="rotate(0) translate(0 -5.8)"/>
-              <ellipse rx="3.4" ry="5.2" transform="rotate(72) translate(0 -5.8)"/>
-              <ellipse rx="3.4" ry="5.2" transform="rotate(144) translate(0 -5.8)"/>
-              <ellipse rx="3.4" ry="5.2" transform="rotate(216) translate(0 -5.8)"/>
-              <ellipse rx="3.4" ry="5.2" transform="rotate(288) translate(0 -5.8)"/>
-            </g>
-            <circle r="1.9" fill="#D94A38"/>
-          </g>
-          <g class="plum-blossom" transform="translate(282 176)">
-            <circle r="10" fill="#D94A38" opacity="0.14"/>
-            <g fill="#D94A38">
-              <ellipse rx="3.4" ry="5" transform="rotate(0) translate(0 -5.6)"/>
-              <ellipse rx="3.4" ry="5" transform="rotate(72) translate(0 -5.6)"/>
-              <ellipse rx="3.4" ry="5" transform="rotate(144) translate(0 -5.6)"/>
-              <ellipse rx="3.4" ry="5" transform="rotate(216) translate(0 -5.6)"/>
-              <ellipse rx="3.4" ry="5" transform="rotate(288) translate(0 -5.6)"/>
-            </g>
-            <circle r="1.8" fill="#F2EAE0"/>
-          </g>
-          <g class="plum-blossom" transform="translate(404 184)">
-            <g fill="#D94A38" opacity="0.9">
-              <ellipse rx="3.2" ry="4.8" transform="rotate(0) translate(0 -5.4)"/>
-              <ellipse rx="3.2" ry="4.8" transform="rotate(72) translate(0 -5.4)"/>
-              <ellipse rx="3.2" ry="4.8" transform="rotate(144) translate(0 -5.4)"/>
-              <ellipse rx="3.2" ry="4.8" transform="rotate(216) translate(0 -5.4)"/>
-              <ellipse rx="3.2" ry="4.8" transform="rotate(288) translate(0 -5.4)"/>
-            </g>
-            <circle r="1.8" fill="#F2EAE0"/>
-          </g>
-          <g class="plum-bud" transform="translate(64 46)"><circle r="2.6" fill="#D94A38"/></g>
-          <g class="plum-bud" transform="translate(146 132)"><circle r="2.2" fill="#F2EAE0" opacity="0.8"/></g>
-          <g class="plum-bud" transform="translate(414 154)"><circle r="2.4" fill="#D94A38" opacity="0.9"/></g>
-        </g>
-      </svg>
-    </div>
-
-    <!-- B. 晴冬木格窗棂 -->
-    <div class="bd-layer bd-window">
-      <div class="win-sun"></div>
-      <div class="win-beams" aria-hidden="true">
-        <i class="win-beam b1"></i>
-        <i class="win-beam b2"></i>
-        <i class="win-beam b3"></i>
+    <!-- A. 初一暖阳桌搭 -->
+    <div class="bd-layer bd-morning">
+      <div class="sun-beams">
+        <i class="sun-beam b1"></i>
+        <i class="sun-beam b2"></i>
+        <i class="sun-beam b3"></i>
       </div>
-      <div class="win-bokeh"></div>
-      <svg class="win-plum-shadow" viewBox="0 0 480 320" aria-hidden="true" focusable="false">
-        <g fill="none" stroke="#5A4332" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M-12 34 C 64 44, 118 58, 168 92 C 212 122, 236 158, 282 176 C 320 190, 356 192, 404 184" stroke-width="10"/>
-          <path d="M96 62 C 118 34, 142 18, 182 8" stroke-width="5.6"/>
-          <path d="M112 66 C 136 84, 164 96, 198 100" stroke-width="4.4"/>
-          <path d="M182 100 C 206 74, 234 54, 264 44" stroke-width="4.6"/>
-          <path d="M212 132 C 242 140, 266 152, 286 172" stroke-width="3.6"/>
-          <path d="M266 170 C 286 144, 310 126, 340 116" stroke-width="3.6"/>
-          <path d="M312 186 C 334 200, 356 206, 380 206" stroke-width="2.8"/>
-          <path d="M146 80 C 150 102, 156 118, 168 134" stroke-width="3"/>
-          <path d="M364 188 C 378 172, 394 160, 414 154" stroke-width="2.6"/>
+      <svg class="leaf-shadow" viewBox="0 0 720 520" preserveAspectRatio="xMaxYMin slice" focusable="false">
+        <g class="leaf-frame" fill="none" stroke="#8E7358" stroke-linecap="round">
+          <path d="M420 -30 L760 400" stroke-width="22"/>
+          <path d="M180 -30 L620 560" stroke-width="18"/>
+          <path d="M160 250 L760 170" stroke-width="14"/>
         </g>
-        <g fill="#5A4332">
-          <circle cx="182" cy="8" r="8"/><circle cx="264" cy="44" r="7"/><circle cx="198" cy="100" r="7"/>
-          <circle cx="340" cy="116" r="6.4"/><circle cx="282" cy="176" r="6"/><circle cx="404" cy="184" r="5.6"/>
-          <circle cx="96" cy="62" r="4"/><circle cx="146" cy="132" r="3.6"/>
+        <g class="leaf-branch" fill="none" stroke="#8E7358" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M730 34 C 620 76, 536 128, 420 168 C 336 198, 262 236, 148 258" stroke-width="9"/>
+          <path d="M570 104 C 548 158, 524 208, 478 250" stroke-width="5"/>
+          <path d="M424 162 C 438 214, 460 252, 512 288" stroke-width="5"/>
+          <path d="M304 206 C 254 188, 204 172, 148 164" stroke-width="4"/>
+          <path d="M256 230 C 224 278, 200 320, 156 350" stroke-width="4"/>
+          <path d="M652 62 C 608 26, 562 12, 508 6" stroke-width="4.5"/>
+          <path d="M672 84 C 700 130, 712 176, 708 226" stroke-width="4"/>
+        </g>
+        <g class="leaf-blades" fill="#8E7358">
+          <ellipse cx="620" cy="66" rx="30" ry="12" transform="rotate(-14 620 66)"/>
+          <ellipse cx="560" cy="84" rx="28" ry="11" transform="rotate(22 560 84)"/>
+          <ellipse cx="676" cy="118" rx="30" ry="12" transform="rotate(48 676 118)"/>
+          <ellipse cx="520" cy="128" rx="30" ry="12" transform="rotate(-28 520 128)"/>
+          <ellipse cx="592" cy="146" rx="26" ry="10" transform="rotate(34 592 146)"/>
+          <ellipse cx="454" cy="150" rx="32" ry="12" transform="rotate(18 454 150)"/>
+          <ellipse cx="500" cy="204" rx="28" ry="11" transform="rotate(62 500 204)"/>
+          <ellipse cx="540" cy="256" rx="30" ry="12" transform="rotate(44 540 256)"/>
+          <ellipse cx="420" cy="132" rx="28" ry="11" transform="rotate(-34 420 132)"/>
+          <ellipse cx="372" cy="182" rx="32" ry="12" transform="rotate(-8 372 182)"/>
+          <ellipse cx="330" cy="226" rx="28" ry="11" transform="rotate(30 330 226)"/>
+          <ellipse cx="270" cy="184" rx="26" ry="10" transform="rotate(-42 270 184)"/>
+          <ellipse cx="210" cy="170" rx="28" ry="11" transform="rotate(-18 210 170)"/>
+          <ellipse cx="232" cy="282" rx="30" ry="12" transform="rotate(58 232 282)"/>
+          <ellipse cx="188" cy="334" rx="26" ry="10" transform="rotate(40 188 334)"/>
+          <ellipse cx="128" cy="248" rx="26" ry="10" transform="rotate(-6 128 248)"/>
+          <ellipse cx="268" cy="246" rx="24" ry="10" transform="rotate(76 268 246)"/>
+          <ellipse cx="402" cy="236" rx="26" ry="10" transform="rotate(-48 402 236)"/>
+          <ellipse cx="470" cy="286" rx="26" ry="10" transform="rotate(20 470 286)"/>
+          <ellipse cx="692" cy="182" rx="26" ry="10" transform="rotate(76 692 182)"/>
+          <ellipse cx="382" cy="64" rx="26" ry="10" transform="rotate(-24 382 64)"/>
+          <ellipse cx="556" cy="30" rx="26" ry="10" transform="rotate(-40 556 30)"/>
+          <ellipse cx="634" cy="176" rx="24" ry="9" transform="rotate(-62 634 176)"/>
         </g>
       </svg>
-      <i class="win-mullion v v1"></i>
-      <i class="win-mullion v v-short s1"></i>
-      <i class="win-mullion v v-tc"></i>
-      <i class="win-mullion v v-short s2"></i>
-      <i class="win-mullion v v2"></i>
-      <i class="win-mullion h h1"></i>
-      <i class="win-mullion h h2"></i>
-      <div class="win-frame"></div>
+      <div id="morning-sparkles" class="morning-sparkles"></div>
     </div>
 
-    <!-- C. 宣纸茶案极简 -->
-    <div class="bd-layer bd-paper">
-      <svg class="paper-noise" aria-hidden="true" focusable="false">
-        <filter id="paper-noise-filter">
-          <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
-          <feColorMatrix type="saturate" values="0"/>
-        </filter>
-        <rect width="100%" height="100%" filter="url(#paper-noise-filter)"/>
-      </svg>
-      <canvas id="paper-fibers" aria-hidden="true"></canvas>
-      <svg class="paper-mountains" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <!-- B. 跨年烟花夜 -->
+    <div class="bd-layer bd-fireworks">
+      <div class="milky-way"></div>
+      <div id="night-stars" class="night-stars"></div>
+      <svg class="village-horizon" viewBox="0 0 1440 160" preserveAspectRatio="xMidYMax slice" focusable="false">
         <defs>
-          <linearGradient id="ink-hill-far" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#6E6A63" stop-opacity="0.13"/>
-            <stop offset="0.6" stop-color="#6E6A63" stop-opacity="0.06"/>
-            <stop offset="1" stop-color="#6E6A63" stop-opacity="0"/>
-          </linearGradient>
-          <linearGradient id="ink-hill-mid" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#5E5A54" stop-opacity="0.12"/>
-            <stop offset="0.55" stop-color="#5E5A54" stop-opacity="0.05"/>
-            <stop offset="1" stop-color="#5E5A54" stop-opacity="0"/>
-          </linearGradient>
-          <linearGradient id="ink-hill-near" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#4E4A45" stop-opacity="0.11"/>
-            <stop offset="0.5" stop-color="#4E4A45" stop-opacity="0.04"/>
-            <stop offset="1" stop-color="#4E4A45" stop-opacity="0"/>
-          </linearGradient>
-          <filter id="ink-wash-blur" x="-5%" y="-20%" width="110%" height="140%">
-            <feGaussianBlur stdDeviation="3"/>
+          <filter id="village-glow" x="-80%" y="-80%" width="260%" height="260%">
+            <feGaussianBlur stdDeviation="2.2" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
           </filter>
+          <radialGradient id="lamp-glow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#FFE3A0" stop-opacity="0.85"/>
+            <stop offset="0.45" stop-color="#FFD580" stop-opacity="0.28"/>
+            <stop offset="1" stop-color="#FFD580" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="win-halo" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#FFD580" stop-opacity="0.5"/>
+            <stop offset="0.55" stop-color="#FFD580" stop-opacity="0.16"/>
+            <stop offset="1" stop-color="#FFD580" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="hill-back" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#242D55"/>
+            <stop offset="1" stop-color="#1E2746"/>
+          </linearGradient>
+          <linearGradient id="hill-front" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1B2340"/>
+            <stop offset="1" stop-color="#171E38"/>
+          </linearGradient>
         </defs>
-        <g filter="url(#ink-wash-blur)">
-          <path fill="url(#ink-hill-far)" d="M0 300 L0 190 C 120 150, 220 108, 330 124 C 444 140, 512 202, 620 208 C 736 214, 822 128, 940 114 C 1052 100, 1146 164, 1246 182 C 1332 198, 1392 184, 1440 172 L1440 300 Z"/>
-          <path fill="url(#ink-hill-mid)" d="M0 300 L0 238 C 140 210, 260 176, 388 190 C 512 204, 590 246, 712 244 C 838 242, 934 190, 1060 190 C 1178 190, 1304 224, 1440 232 L1440 300 Z"/>
-          <path fill="url(#ink-hill-near)" d="M0 300 L0 274 C 180 254, 330 244, 500 258 C 680 272, 800 288, 980 278 C 1140 268, 1300 256, 1440 268 L1440 300 Z"/>
+
+        <!-- gentle rounded hills -->
+        <path fill="url(#hill-back)" d="M0 160 L0 128 C 90 112 170 108 260 118 C 350 128 420 140 520 134 C 640 126 720 110 840 116 C 960 122 1040 138 1160 132 C 1280 126 1360 110 1440 118 L1440 160 Z"/>
+        <path fill="url(#hill-front)" d="M0 160 L0 146 C 110 132 230 134 340 142 C 460 150 560 146 700 140 C 850 134 970 142 1100 144 C 1230 146 1340 136 1440 138 L1440 160 Z"/>
+        <path fill="#141B33" opacity="0.85" d="M0 160 L0 152 C 180 144 360 150 540 152 C 760 154 940 148 1120 150 C 1260 152 1360 150 1440 148 L1440 160 Z"/>
+
+        <!-- cozy rounded pines -->
+        <g class="village-pines" fill="#1F2A4A" stroke="#1F2A4A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M30 102 L45 125 L37 125 L51 142 L9 142 L23 125 L15 125 Z"/>
+          <path d="M420 116 L432 132 L427 132 L438 143 L402 143 L413 132 L408 132 Z"/>
+          <path d="M608 100 L624 126 L616 126 L631 145 L585 145 L600 126 L592 126 Z"/>
+          <path d="M636 118 L648 134 L643 134 L654 145 L618 145 L629 134 L624 134 Z"/>
+          <path d="M694 107 L707 128 L701 128 L714 142 L674 142 L687 128 L681 128 Z"/>
+          <path d="M852 113 L864 130 L859 130 L870 143 L834 143 L845 130 L840 130 Z"/>
+          <path d="M948 118 L958 132 L954 132 L964 143 L932 143 L942 132 L938 132 Z"/>
+          <path d="M1096 114 L1108 131 L1103 131 L1114 144 L1078 144 L1089 131 L1084 131 Z"/>
+          <path d="M1404 101 L1420 127 L1412 127 L1427 144 L1381 144 L1396 127 L1388 127 Z"/>
+        </g>
+        <g class="village-trunks" fill="#161C34">
+          <rect x="28" y="140" width="4" height="11" rx="1.5"/>
+          <rect x="418" y="141" width="4" height="10" rx="1.5"/>
+          <rect x="606" y="142" width="4" height="11" rx="1.5"/>
+          <rect x="634" y="142" width="4" height="11" rx="1.5"/>
+          <rect x="692" y="140" width="4" height="11" rx="1.5"/>
+          <rect x="850" y="141" width="4" height="11" rx="1.5"/>
+          <rect x="946" y="141" width="4" height="11" rx="1.5"/>
+          <rect x="1092" y="142" width="4" height="11" rx="1.5"/>
+          <rect x="1402" y="142" width="4" height="11" rx="1.5"/>
+        </g>
+
+        <!-- distant miniature cottages -->
+        <g class="village-far-houses">
+          <rect x="444" y="121" width="54" height="21" rx="3" fill="#2A3258"/>
+          <path d="M435 122 Q435 119 438 118 L466 104 Q471 102 476 104 L504 118 Q507 119 507 122 Z" fill="#1B2242"/>
+          <rect x="472" y="108" width="8" height="14" rx="1.5" fill="#1B2242"/>
+          <rect x="748" y="118" width="58" height="24" rx="3" fill="#2C345C"/>
+          <path d="M738 119 Q738 116 741 115 L771 100 Q777 98 783 100 L813 115 Q816 116 816 119 Z" fill="#1A2140"/>
+          <rect x="796" y="106" width="8" height="14" rx="1.5" fill="#1A2140"/>
+          <rect x="874" y="122" width="48" height="20" rx="3" fill="#283057"/>
+          <path d="M866 123 Q866 120 868 119 L893 106 Q898 104 903 106 L928 119 Q930 120 930 123 Z" fill="#1B2242"/>
+        </g>
+
+        <!-- cozy cottages -->
+        <g class="village-houses">
+          <!-- big left cottage -->
+          <rect x="78" y="80" width="100" height="62" rx="5" fill="#2B335A"/>
+          <path d="M58 84 Q58 79 64 76 L120 40 Q128 36 136 40 L190 76 Q196 79 196 84 Z" fill="#1A2140"/>
+          <rect x="150" y="50" width="13" height="28" rx="2.5" fill="#1A2140"/>
+          <rect x="147" y="47" width="19" height="5" rx="2" fill="#232B50"/>
+          <path d="M80 86 H176" stroke="#3A4474" stroke-width="1.4" opacity="0.45"/>
+
+          <!-- medium left cottage -->
+          <rect x="206" y="96" width="90" height="46" rx="5" fill="#2E365E"/>
+          <path d="M192 100 Q192 96 197 93 L243 63 Q251 59 259 63 L305 93 Q310 96 310 100 Z" fill="#1B2242"/>
+          <rect x="268" y="66" width="12" height="27" rx="2.5" fill="#1B2242"/>
+          <rect x="265" y="63" width="18" height="5" rx="2" fill="#26305A"/>
+          <path d="M208 102 H294" stroke="#3A4474" stroke-width="1.2" opacity="0.4"/>
+
+          <!-- small left cottage -->
+          <rect x="322" y="108" width="64" height="34" rx="4" fill="#283057"/>
+          <path d="M312 111 Q312 108 316 106 L349 84 Q355 81 361 84 L394 106 Q398 108 398 111 Z" fill="#1A2140"/>
+          <path d="M324 113 H384" stroke="#363F6B" stroke-width="1.1" opacity="0.4"/>
+
+          <!-- small right cottage -->
+          <rect x="1006" y="106" width="68" height="36" rx="4" fill="#2C345C"/>
+          <path d="M996 109 Q996 106 1000 104 L1034 82 Q1040 79 1046 82 L1080 104 Q1084 106 1084 109 Z" fill="#1A2140"/>
+          <path d="M1008 111 H1072" stroke="#363F6B" stroke-width="1.1" opacity="0.4"/>
+
+          <!-- medium right cottage -->
+          <rect x="1124" y="94" width="88" height="48" rx="5" fill="#2B335A"/>
+          <path d="M1110 98 Q1110 94 1115 91 L1159 61 Q1166 57 1173 61 L1218 91 Q1223 94 1223 98 Z" fill="#1A2140"/>
+          <rect x="1186" y="64" width="12" height="26" rx="2.5" fill="#1A2140"/>
+          <rect x="1183" y="61" width="18" height="5" rx="2" fill="#26305A"/>
+          <path d="M1126 100 H1210" stroke="#3A4474" stroke-width="1.2" opacity="0.4"/>
+
+          <!-- big right cottage -->
+          <rect x="1268" y="82" width="100" height="60" rx="5" fill="#2E365E"/>
+          <path d="M1248 86 Q1248 82 1254 79 L1310 42 Q1318 38 1326 42 L1380 79 Q1386 82 1386 86 Z" fill="#1B2242"/>
+          <rect x="1340" y="52" width="13" height="28" rx="2.5" fill="#1B2242"/>
+          <rect x="1337" y="49" width="19" height="5" rx="2" fill="#26305A"/>
+          <path d="M1270 88 H1366" stroke="#3A4474" stroke-width="1.4" opacity="0.45"/>
+        </g>
+
+        <!-- warm window bloom halos -->
+        <g class="village-halos" fill="url(#win-halo)">
+          <circle cx="128" cy="104" r="46"/>
+          <circle cx="252" cy="112" r="36"/>
+          <circle cx="354" cy="122" r="26"/>
+          <circle cx="1040" cy="120" r="30"/>
+          <circle cx="1174" cy="110" r="40"/>
+          <circle cx="1320" cy="104" r="50"/>
+          <circle cx="471" cy="130" r="18"/>
+          <circle cx="777" cy="128" r="20"/>
+          <circle cx="898" cy="132" r="16"/>
+        </g>
+
+        <!-- warm glowing windows & arched doors -->
+        <g class="village-windows" fill="#FFD580" filter="url(#village-glow)">
+          <rect x="94" y="96" width="15" height="17" rx="2.5"/>
+          <rect x="146" y="96" width="15" height="17" rx="2.5"/>
+          <path d="M119 142 L119 121 Q119 112 128.5 112 Q138 112 138 121 L138 142 Z" fill="#FFC86B"/>
+          <rect x="220" y="107" width="13" height="15" rx="2.5"/>
+          <rect x="268" y="107" width="13" height="15" rx="2.5"/>
+          <path d="M242 142 L242 126 Q242 118 251 118 Q260 118 260 126 L260 142 Z" fill="#F6B95C"/>
+          <rect x="334" y="116" width="12" height="14" rx="2"/>
+          <rect x="362" y="116" width="12" height="14" rx="2"/>
+          <path d="M348 142 L348 132 Q348 126 354 126 Q360 126 360 132 L360 142 Z" fill="#F6B95C"/>
+          <rect x="1018" y="114" width="12" height="14" rx="2"/>
+          <rect x="1048" y="114" width="12" height="14" rx="2"/>
+          <path d="M1032 142 L1032 131 Q1032 124 1039 124 Q1046 124 1046 131 L1046 142 Z" fill="#F6B95C"/>
+          <rect x="1138" y="104" width="14" height="16" rx="2.5"/>
+          <rect x="1180" y="104" width="14" height="16" rx="2.5"/>
+          <path d="M1157 142 L1157 124 Q1157 116 1166 116 Q1175 116 1175 124 L1175 142 Z" fill="#F6B95C"/>
+          <rect x="1284" y="96" width="16" height="18" rx="2.5"/>
+          <rect x="1334" y="96" width="16" height="18" rx="2.5"/>
+          <path d="M1307 142 L1307 121 Q1307 112 1317 112 Q1327 112 1327 121 L1327 142 Z" fill="#FFC86B"/>
+          <rect x="452" y="128" width="7" height="9" rx="1.5" fill="#F6C36F"/>
+          <rect x="479" y="128" width="7" height="9" rx="1.5" fill="#F6C36F"/>
+          <rect x="758" y="126" width="7" height="9" rx="1.5" fill="#F6C36F"/>
+          <rect x="786" y="126" width="7" height="9" rx="1.5" fill="#F6C36F"/>
+          <rect x="774" y="131" width="6" height="11" rx="1.5" fill="#F6C36F"/>
+          <rect x="882" y="130" width="7" height="8" rx="1.5" fill="#F6C36F"/>
+          <rect x="905" y="130" width="7" height="8" rx="1.5" fill="#F6C36F"/>
+          <rect x="895" y="133" width="6" height="9" rx="1.5" fill="#F6C36F"/>
+        </g>
+
+        <!-- window panes (soft dark mullions) -->
+        <path class="village-panes" fill="none" stroke="#2E3862" stroke-width="1.1" stroke-linecap="round" opacity="0.62" d="M101.5 96 V113 M94 104.5 H109 M153.5 96 V113 M146 104.5 H161 M226.5 107 V122 M220 114.5 H233 M274.5 107 V122 M268 114.5 H281 M340 116 V130 M334 123 H346 M368 116 V130 M362 123 H374 M1024 114 V128 M1018 121 H1030 M1054 114 V128 M1048 121 H1060 M1145 104 V120 M1138 112 H1152 M1187 104 V120 M1180 112 H1194 M1292 96 V114 M1284 105 H1300 M1342 96 V114 M1334 105 H1350"/>
+
+        <!-- soft golden streetlamps -->
+        <g class="village-lamps">
+          <circle cx="196" cy="116" r="17" fill="url(#lamp-glow)"/>
+          <rect x="194.8" y="116" width="2.4" height="34" rx="1.2" fill="#2C3358"/>
+          <rect x="193" y="111" width="6" height="2.4" rx="1.2" fill="#2C3358"/>
+          <circle cx="196" cy="116" r="3.4" fill="#FFE3A0"/>
+          <circle cx="524" cy="116" r="16" fill="url(#lamp-glow)"/>
+          <rect x="522.8" y="116" width="2.4" height="34" rx="1.2" fill="#2C3358"/>
+          <rect x="521" y="111" width="6" height="2.4" rx="1.2" fill="#2C3358"/>
+          <circle cx="524" cy="116" r="3.2" fill="#FFE3A0"/>
+          <circle cx="730" cy="114" r="16" fill="url(#lamp-glow)"/>
+          <rect x="728.8" y="114" width="2.4" height="36" rx="1.2" fill="#2C3358"/>
+          <rect x="727" y="109" width="6" height="2.4" rx="1.2" fill="#2C3358"/>
+          <circle cx="730" cy="114" r="3.2" fill="#FFE3A0"/>
+          <circle cx="980" cy="116" r="16" fill="url(#lamp-glow)"/>
+          <rect x="978.8" y="116" width="2.4" height="34" rx="1.2" fill="#2C3358"/>
+          <rect x="977" y="111" width="6" height="2.4" rx="1.2" fill="#2C3358"/>
+          <circle cx="980" cy="116" r="3.2" fill="#FFE3A0"/>
+          <circle cx="1236" cy="116" r="16" fill="url(#lamp-glow)"/>
+          <rect x="1234.8" y="116" width="2.4" height="34" rx="1.2" fill="#2C3358"/>
+          <rect x="1233" y="111" width="6" height="2.4" rx="1.2" fill="#2C3358"/>
+          <circle cx="1236" cy="116" r="3.2" fill="#FFE3A0"/>
         </g>
       </svg>
-      <div class="paper-frame"></div>
-      <div class="paper-seal" aria-hidden="true">
-        <svg viewBox="0 0 64 64" focusable="false">
-          <defs>
-            <filter id="seal-rough" x="-10%" y="-10%" width="120%" height="120%">
-              <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/>
-              <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
-            </filter>
-          </defs>
-          <g filter="url(#seal-rough)">
-            <rect x="5" y="5" width="54" height="54" rx="5" fill="#A6342A"/>
-            <rect x="9" y="9" width="46" height="46" rx="2.5" fill="none" stroke="#F4EBDB" stroke-width="1.5" opacity="0.86"/>
-            <text x="32" y="30" text-anchor="middle" font-family="Songti SC, STSong, serif" font-weight="700" font-size="21" fill="#F7F0E1">岁</text>
-            <text x="32" y="51" text-anchor="middle" font-family="Songti SC, STSong, serif" font-weight="700" font-size="21" fill="#F7F0E1">安</text>
-          </g>
-        </svg>
-      </div>
     </div>
-
-    <div class="bd-vignette"></div>
   </div>
 
-  <!-- ============================ Fireworks canvas ============================ -->
+  <!-- ============================ Celebration canvas ============================ -->
   <canvas id="fx-canvas" aria-hidden="true"></canvas>
 
-  <!-- ============================ Lantern wires & layer ============================ -->
-  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
-    <defs>
-      <linearGradient id="cord-gold-grad" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#C9A45A"/>
-        <stop offset="0.55" stop-color="#8C6F42"/>
-        <stop offset="1" stop-color="#5C4632"/>
-      </linearGradient>
-    </defs>
-  </svg>
-  <svg id="lantern-cord" aria-hidden="true" focusable="false"></svg>
-  <div id="lantern-layer" aria-label="悬挂灯笼"></div>
+  <!-- ============================ Top fairy bulb string ============================ -->
+  <div id="fairy-lights" class="fairy-lights" aria-hidden="true"></div>
+
+  <!-- ============================ Slim warm desk top bar ============================ -->
+  <header id="menubar" class="menubar">
+    <div class="menubar-left">
+      <span class="menubar-dot" aria-hidden="true"></span>
+      <span class="menubar-brand">Cozyicons</span>
+      <span class="menubar-sep" aria-hidden="true">·</span>
+      <span class="menubar-sub">2027 初一</span>
+    </div>
+    <div class="menubar-right">
+      <div class="theme-toggle" role="group" aria-label="主题切换">
+        <button id="theme-morning" class="theme-btn is-active" type="button" data-theme-btn="morning" aria-pressed="true" title="初一暖阳">
+          <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+            <circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M8 1.4v2.1M8 12.5v2.1M1.4 8h2.1M12.5 8h2.1M3.3 3.3l1.5 1.5M11.2 11.2l1.5 1.5M12.7 3.3l-1.5 1.5M4.8 11.2l-1.5 1.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+          <span>暖阳</span>
+        </button>
+        <button id="theme-fireworks" class="theme-btn" type="button" data-theme-btn="fireworks" aria-pressed="false" title="跨年烟花夜">
+          <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+            <path d="M8 1.5c.5 3 2.5 5 5.5 5.5-3 .5-5 2.5-5.5 5.5-.5-3-2.5-5-5.5-5.5 3-.5 5-2.5 5.5-5.5Z" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/>
+            <circle cx="12.6" cy="3.2" r="1" fill="currentColor"/>
+            <circle cx="3.4" cy="12.4" r="0.9" fill="currentColor"/>
+          </svg>
+          <span>烟花夜</span>
+        </button>
+      </div>
+      <button id="toys-btn" class="menubar-btn" type="button" aria-expanded="false" aria-controls="toys-popover" title="打开桌搭玩具">
+        <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+          <rect x="2.2" y="2.2" width="4.6" height="4.6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.25"/>
+          <rect x="9.2" y="2.2" width="4.6" height="4.6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.25"/>
+          <rect x="2.2" y="9.2" width="4.6" height="4.6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.25"/>
+          <circle cx="11.5" cy="11.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.25"/>
+        </svg>
+        <span>桌搭玩具</span>
+      </button>
+    </div>
+  </header>
 
   <!-- ============================ Simulated desktop ============================ -->
   <div id="desktop">
-    <div id="desktop-icons" aria-label="桌面图标"></div>
+    <div id="desktop-left" class="icon-column left" aria-label="桌面左侧图标"></div>
+    <div id="desktop-right" class="icon-column right" aria-label="桌面右侧图标"></div>
+    <div id="hint-line" class="hint-line">点击空白处放礼花 · 点小羊抽 2027 签</div>
+    <nav id="dock" aria-label="Dock 应用栏">
+      <div id="dock-inner"></div>
+    </nav>
   </div>
 
-  <!-- ============================ Couplets composition ============================ -->
-  <div id="couplet-layer" data-palette="vermilion" data-ink="gold" aria-label="春联与窗花"></div>
+  <!-- ============================ 2026 烦恼 paper ball ============================ -->
+  <div id="worry-ball" class="worry-ball" aria-hidden="true">
+    <span>2026 烦恼</span>
+  </div>
 
-  <!-- ============================ Transient popups ============================ -->
+  <!-- ============================ Stickers layer ============================ -->
+  <div id="sticker-layer" class="sticker-layer" aria-label="圆角小贴纸"></div>
+
+  <!-- ============================ Transient bubbles ============================ -->
   <div id="floaty-layer" class="floaty-layer" aria-hidden="true"></div>
+
+  <!-- ============================ 2027 luck card ============================ -->
+  <div id="luck-card" class="luck-card" role="dialog" aria-label="2027 好运小卡片" hidden>
+    <div class="luck-card-top"><span class="luck-dot"></span>2027 · 好运小卡片</div>
+    <strong class="luck-title">好事发生</strong>
+    <p class="luck-sub">羊羊得意 · 柿柿如意 · 平安喜乐</p>
+    <span class="luck-close-hint">点一下收起</span>
+  </div>
+
+  <!-- ============================ Toast ============================ -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <!-- ============================ Dock ============================ -->
-  <nav id="dock" aria-label="Dock 应用栏">
-    <div id="dock-inner"></div>
-  </nav>
-
-  <!-- ============================ Floating pill & drawer ============================ -->
-  <button id="drawer-pill" class="drawer-pill" type="button" aria-expanded="false" aria-controls="drawer" title="打开春节工坊">
-    <span class="pill-glyph" aria-hidden="true">
-      <svg viewBox="0 0 16 16" width="14" height="14" focusable="false">
-        <rect x="2.1" y="2.1" width="11.8" height="11.8" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.25"/>
-        <path d="M8 2.4 L13.6 8 L8 13.6 L2.4 8 Z M8 5.2 L10.8 8 L8 10.8 L5.2 8 Z" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/>
-        <circle cx="8" cy="8" r="1" fill="currentColor"/>
-      </svg>
-    </span>
-    <span class="pill-label">春节工坊</span>
-    <span class="pill-chev" aria-hidden="true">›</span>
-  </button>
-
-  <aside id="drawer" class="drawer" role="dialog" aria-label="春节工坊控制台" aria-hidden="true">
-    <header class="drawer-head">
-      <div class="drawer-title">
-        <strong>春宵暖灯</strong>
-        <small>Hearth Lantern · CNY Cozy Studio</small>
-      </div>
-      <button id="drawer-close" class="icon-btn" type="button" aria-label="收起控制台">✕</button>
+  <!-- ============================ 桌搭玩具 popover ============================ -->
+  <aside id="toys-popover" class="toys-popover" role="dialog" aria-label="桌搭玩具" hidden>
+    <header class="toys-head">
+      <div class="toys-title">桌搭玩具<small>Cozy Desk Toys</small></div>
+      <button id="toys-close" class="toys-close" type="button" aria-label="收起桌搭玩具">✕</button>
     </header>
 
-    <div class="drawer-quick">
-      <button id="btn-show" class="quick-btn primary" type="button" title="点亮灯笼、贴好春联，并播放 12 秒终章">一键拜年秀</button>
-      <button id="btn-sound" class="quick-btn" type="button" title="开启 / 关闭合成音效">音效</button>
-      <button id="btn-snapshot" class="quick-btn" type="button" title="合成当前画面并保存为 PNG">保存截图</button>
+    <div class="toy-row">
+      <span class="toy-label">主题切换<small>两种心情，随时换台</small></span>
+      <div class="seg" role="group" aria-label="主题切换">
+        <button id="seg-morning" class="seg-btn is-active" type="button" data-theme-pick="morning" aria-pressed="true">初一暖阳</button>
+        <button id="seg-fireworks" class="seg-btn" type="button" data-theme-pick="fireworks" aria-pressed="false">跨年烟花夜</button>
+      </div>
     </div>
 
-    <div class="drawer-tabs" role="tablist" aria-label="工坊分区">
-      <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="fireworks">烟花</button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="lanterns">灯笼</button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="couplets">春联</button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="desktop">桌面与导出</button>
+    <div class="toy-row" id="row-stickers">
+      <span class="toy-label">圆角现代小贴纸<small>奶油便签，可拖动、点按换色</small></span>
+      <label class="switch" aria-label="圆角现代小贴纸开关">
+        <input id="switch-stickers" type="checkbox">
+        <span class="slider"></span>
+      </label>
     </div>
 
-    <div class="drawer-body">
-      <!-- ---------------- Fireworks ---------------- -->
-      <section class="tab-panel is-active" data-panel="fireworks" role="tabpanel">
-        <p class="panel-note">
-          点击夜空任意处发射烟花，按住并拖动可以连发；按 <strong>空格键</strong> 在中央放一枚庆祝礼花。每次绽放都会轻轻带动附近的灯笼。
-        </p>
-        <div class="card">
-          <div class="row">
-            <span class="row-label">自动烟花秀<small>错落有致的节奏，不会刷屏</small></span>
-            <label class="switch" aria-label="自动烟花秀开关">
-              <input id="sw-auto" type="checkbox">
-              <span class="slider"></span>
-            </label>
-          </div>
-        </div>
-        <div class="section-title">花型试放</div>
-        <div class="chip-row" role="group" aria-label="烟花花型">
-          <button class="shell-chip is-active" type="button" data-shell="willow">金柳</button>
-          <button class="shell-chip" type="button" data-shell="peony">牡丹</button>
-          <button class="shell-chip" type="button" data-shell="chrysanthemum">菊花</button>
-          <button class="shell-chip" type="button" data-shell="double-ring">双环</button>
-          <button class="shell-chip" type="button" data-shell="blessing">福光彩蛋</button>
-        </div>
-        <div class="btn-row" style="margin-top:10px">
-          <button id="btn-random-shell" class="ghost-btn" type="button">随机一发</button>
-        </div>
-        <p class="panel-hint">金柳垂丝、牡丹团圆、菊花利落、双环交辉、福光彩蛋藏着小小祝福；暖日与宣纸底上则会换成金箔微尘与花瓣轻扬。</p>
-      </section>
-
-      <!-- ---------------- Lanterns ---------------- -->
-      <section class="tab-panel" data-panel="lanterns" role="tabpanel">
-        <p class="panel-note">
-          划过灯笼可轻拂，拖住并松手能荡起秋千；轻点灯笼可切换点亮 / 熄灭。双击或长拖都不影响它们的阻尼摆动。
-        </p>
-        <div class="btn-row">
-          <button id="btn-light-all" class="ghost-btn" type="button">一键全亮</button>
-          <button id="btn-stagger" class="ghost-btn" type="button">错落点亮</button>
-          <button id="btn-dim-all" class="ghost-btn" type="button">全部熄灭</button>
-        </div>
-        <div class="section-title">灯笼款式</div>
-        <div class="chip-row" id="style-chips" role="group" aria-label="灯笼款式">
-          <button class="style-chip" type="button" data-style="palace">宫灯</button>
-          <button class="style-chip" type="button" data-style="round">圆灯</button>
-          <button class="style-chip" type="button" data-style="persimmon">柿柿如意</button>
-          <button class="style-chip" type="button" data-style="carousel">走马灯</button>
-        </div>
-        <div class="section-title">风与数量</div>
-        <div class="card">
-          <div class="row">
-            <span class="row-label">微风强度<small>轻轻吹拂，或让它们摇得更欢</small></span>
-            <span class="row-val" id="wind-val">45</span>
-          </div>
-          <div class="row">
-            <input id="wind-range" type="range" min="0" max="100" value="45" aria-label="微风强度">
-          </div>
-          <div class="row" style="margin-top:12px">
-            <span class="row-label">灯笼数量<small>左右错落垂挂在檐角</small></span>
-            <div class="chip-row" id="count-btns" role="group" aria-label="灯笼数量">
-              <button class="count-btn" type="button" data-count="4">4</button>
-              <button class="count-btn is-active" type="button" data-count="6">6</button>
-              <button class="count-btn" type="button" data-count="8">8</button>
-            </div>
-          </div>
-        </div>
-        <div class="status-line" id="lantern-status">6 盏灯笼静静垂着，等你点亮。</div>
-      </section>
-
-      <!-- ---------------- Couplets ---------------- -->
-      <section class="tab-panel" data-panel="couplets" role="tabpanel">
-        <div class="section-title">春联预设</div>
-        <div class="preset-grid" id="preset-grid" role="group" aria-label="春联预设"></div>
-        <div class="btn-row" style="margin-top:10px">
-          <button id="btn-snap" class="ghost-btn" type="button">一键归位</button>
-          <button id="btn-visible" class="ghost-btn" type="button">隐藏春联</button>
-          <button id="btn-invert" class="ghost-btn" type="button">翻正福字</button>
-        </div>
-
-        <div class="section-title">自己写一副</div>
-        <div class="card" id="editor-card">
-          <label class="field">
-            <span>横批</span>
-            <input id="inp-lintel" type="text" maxlength="12" autocomplete="off" spellcheck="false" placeholder="春宵暖灯">
-          </label>
-          <div class="field-row">
-            <label class="field">
-              <span>上联（右）</span>
-              <input id="inp-upper" type="text" maxlength="16" autocomplete="off" spellcheck="false" placeholder="灯火可亲岁岁安">
-            </label>
-            <label class="field">
-              <span>下联（左）</span>
-              <input id="inp-lower" type="text" maxlength="16" autocomplete="off" spellcheck="false" placeholder="山河无恙年年暖">
-            </label>
-          </div>
-          <label class="field field-fu">
-            <span>门心（单字）</span>
-            <input id="inp-fu" type="text" maxlength="1" autocomplete="off" spellcheck="false" placeholder="福">
-          </label>
-        </div>
-
-        <div class="section-title">纸色与墨色</div>
-        <div class="card">
-          <div class="palette-row" role="group" aria-label="春联纸色">
-            <button class="palette-chip is-active" type="button" data-palette="vermilion"><i class="swatch sw-vermilion"></i>朱砂红</button>
-            <button class="palette-chip" type="button" data-palette="crimson"><i class="swatch sw-crimson"></i>洒金绛红</button>
-            <button class="palette-chip" type="button" data-palette="cream"><i class="swatch sw-cream"></i>暖白宣纸</button>
-          </div>
-          <div class="ink-row" style="margin-top:9px" role="group" aria-label="春联墨色">
-            <button class="ink-chip is-active" type="button" data-ink="gold"><i class="swatch sw-gold"></i>哑光香槟金</button>
-            <button class="ink-chip" type="button" data-ink="ink"><i class="swatch sw-ink"></i>松烟浓墨</button>
-          </div>
-        </div>
-
-        <div class="btn-row" style="margin-top:10px">
-          <button id="btn-reset" class="ghost-btn danger" type="button">重置默认</button>
-        </div>
-        <p class="panel-hint">拖动任意一副春联或窗花自由摆放，松手时靠近原位会自动吸附；双击倒「福」可以翻正 / 倒贴。自定义文字与位置会自动保存在本机。</p>
-      </section>
-
-      <!-- ---------------- Desktop & export ---------------- -->
-      <section class="tab-panel" data-panel="desktop" role="tabpanel">
-        <div class="hide-in-overlay">
-          <div class="section-title">桌面背景</div>
-          <div class="bd-grid" role="group" aria-label="桌面背景">
-            <button class="bd-btn is-active" type="button" data-backdrop-btn="eve-night">
-              <span class="bd-thumb thumb-eve"></span>
-              除夕庭院
-            </button>
-            <button class="bd-btn" type="button" data-backdrop-btn="warm-window">
-              <span class="bd-thumb thumb-window"></span>
-              暖日窗棂
-            </button>
-            <button class="bd-btn" type="button" data-backdrop-btn="rice-paper">
-              <span class="bd-thumb thumb-paper"></span>
-              宣纸茶案
-            </button>
-          </div>
-        </div>
-
-        <div class="section-title">导出与分享</div>
-        <div class="card">
-          <div class="row">
-            <span class="row-label">保存当前画面<small>背景 + 灯笼 + 春联 + 烟花合成为高清 PNG</small></span>
-          </div>
-          <div class="btn-row" style="margin-top:10px">
-            <button id="btn-snapshot-2" class="ghost-btn" type="button">保存截图</button>
-          </div>
-        </div>
-
-        <div class="section-title">桌面悬浮层</div>
-        <p class="panel-note" style="margin-bottom:8px">
-          想让灯笼和烟花浮在真正的桌面上？在终端运行本目录的 <code>./run-desktop.sh</code>，会编译并打开透明悬浮层（同一套 <code>?mode=overlay</code> 页面）。菜单栏图标可切换「穿透点击」与「显示 / 隐藏」。
-        </p>
-        <div class="status-line">快捷键：空格 放礼花 · Esc 收起工坊 · 双击倒福翻面</div>
-      </section>
+    <div class="toy-row">
+      <span class="toy-label">一键扫尘<small>把 2026 烦恼丢进竹编桶</small></span>
+      <button id="btn-sweep" class="toy-action" type="button">一键扫尘</button>
     </div>
 
-    <footer class="drawer-foot">
-      <span>所有灯光、烟花与声音都在本机生成，离线可用。</span>
-      <span class="foot-mark">灯火可亲 · 岁岁安</span>
-    </footer>
+    <div class="toy-row">
+      <span class="toy-label">轻音效<small>礼花、风铃与烟花的轻合成声</small></span>
+      <label class="switch" aria-label="轻音效开关">
+        <input id="switch-sound" type="checkbox">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="toy-row" id="row-auto" hidden>
+      <span class="toy-label">自动烟花秀<small>留白呼吸的节奏，不会刷屏</small></span>
+      <label class="switch" aria-label="自动烟花秀开关">
+        <input id="switch-auto" type="checkbox" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <button id="btn-snapshot" class="toy-export" type="button">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
+        <rect x="1.8" y="3.4" width="12.4" height="9.2" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <circle cx="8" cy="8" r="2.4" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M5.4 3.4l.8-1.3h3.6l.8 1.3" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>
+      </svg>
+      <span>导出截图 (PNG)</span>
+    </button>
+    <p class="toys-foot">所有光、烟花与声音都在本机生成 · 离线可用</p>
   </aside>
+
+  <!-- ============================ Overlay corner handle ============================ -->
+  <div id="overlay-pill" class="overlay-pill">
+    <button id="overlay-toggle" class="overlay-pill-btn" type="button" aria-expanded="false" aria-controls="overlay-panel">
+      <span class="overlay-dot" aria-hidden="true"></span><span>桌搭</span>
+    </button>
+    <div id="overlay-panel" class="overlay-panel" hidden>
+      <div class="overlay-row">
+        <button type="button" class="overlay-chip is-active" data-overlay-theme="morning" aria-pressed="true">暖阳</button>
+        <button type="button" class="overlay-chip" data-overlay-theme="fireworks" aria-pressed="false">烟花夜</button>
+      </div>
+      <div class="overlay-row">
+        <button type="button" class="overlay-chip" id="overlay-pop">放礼花</button>
+        <button type="button" class="overlay-chip" id="overlay-stickers">贴纸</button>
+        <button type="button" class="overlay-chip" id="overlay-sound">音效</button>
+      </div>
+      <button type="button" class="overlay-chip overlay-exit" id="overlay-collapse">收起悬浮层</button>
+    </div>
+  </div>
 
   <script src="audio.js"></script>
   <script src="fireworks.js"></script>
-  <script src="lanterns.js"></script>
-  <script src="couplets.js"></script>
+  <script src="lights.js"></script>
+  <script src="stickers.js"></script>
   <script src="app.js"></script>
 
-<a href="https://zoybzo.github.io/cozyicons/#hearth-lantern" target="_blank" rel="noopener"
-   style="position:fixed;left:18px;bottom:18px;z-index:80;display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:rgba(28,22,20,0.42);color:rgba(245,239,230,0.92);border:1px solid rgba(255,232,200,0.16);backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);font:500 12px/1 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;letter-spacing:.02em;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,0.28),inset 0 1px 0 rgba(255,240,215,0.10);">
-  <span>Full Pack · $4.99 / ¥500</span>
-  <span style="opacity:.65;font-size:13px;line-height:1">›</span>
+<style>
+.sf-hub-cta{position:fixed;left:18px;bottom:18px;z-index:80;display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:rgba(255,252,246,0.72);color:#3D3128;border:1px solid rgba(120,86,52,0.16);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);font:500 12px/1 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;letter-spacing:.02em;text-decoration:none;box-shadow:0 8px 22px rgba(120,86,52,0.12);transition:opacity .2s,transform .2s}
+.sf-hub-cta:hover{transform:translateY(-1px)}
+html[data-theme="fireworks"] .sf-hub-cta{background:rgba(30,41,74,0.58);color:#F8F4EC;border-color:rgba(255,255,255,0.2);box-shadow:0 8px 24px rgba(0,0,0,0.26)}
+</style>
+<a class="sf-hub-cta" href="https://zoybzo.github.io/cozyicons/#hearth-lantern" target="_blank" rel="noopener">
+  <span>Full Pack · $4.99 / ¥500</span><span style="opacity:.6;font-size:13px;line-height:1">›</span>
 </a>
 </body>
 </html>
