@@ -94,3 +94,11 @@ Original illustrated & 3D artworks for macOS and Windows app icons, paired with 
 
 ## Free One-Click Swap Tool (Open Source, MIT)
 - [cozyicons-swap on GitHub](https://github.com/Zoybzo/cozyicons-swap): Zero-dependency helper for batch-applying folder icons and restoring defaults. Verified on macOS (incl. macOS 26 Tahoe via `NSWorkspace.noteFileSystemChanged` with no Finder permission popup); includes a Windows 10/11 PowerShell script and 6 free Cozyicons samples.
+
+## Hearth Lantern — Spring Festival Cozy Suite (New, 2026-12-31)
+- Free live interactive demo: https://zoybzo.github.io/cozyicons/spring/
+- Full pack (16 original CNY icons in 1024px PNG / .icns / .ico + offline fireworks/lanterns/couplets desktop studio + optional macOS overlay source):
+  - Payhip ($4.99): https://payhip.com/b/FO1ao
+  - Gumroad ($4.99): https://hadequing.gumroad.com/l/hearth-lantern-spring-festival-cozy-suite
+  - Ko-fi ($4.99+): https://ko-fi.com/s/3003419fab
+  - BOOTH (¥500): https://cozyicons.booth.pm/items/9584315
