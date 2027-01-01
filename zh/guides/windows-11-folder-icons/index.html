@@ -1,208 +1,26 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Windows 11（24H2/25H2）更换文件夹与回收站图标教程｜空满自动切换与缓存修复【2026】</title>
-  <meta name="description" content="详解 Windows 11 24H2/25H2 使用 .ico 更换文件夹图标、设置回收站空满自动切换，以及图标模糊或不刷新时重建图标缓存的完整命令。">
-  <meta name="theme-color" content="#F8F1E6">
-  <link rel="canonical" href="https://zoybzo.github.io/cozyicons/zh/guides/windows-11-folder-icons/">
-  <link rel="alternate" hreflang="en" href="https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/">
-  <link rel="alternate" hreflang="ja" href="https://zoybzo.github.io/cozyicons/ja/guides/windows-11-folder-icons/">
-  <link rel="alternate" hreflang="zh" href="https://zoybzo.github.io/cozyicons/zh/guides/windows-11-folder-icons/">
-  <link rel="alternate" hreflang="x-default" href="https://zoybzo.github.io/cozyicons/guides/windows-11-folder-icons/">
-  <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Cozyicons">
-  <meta property="og:title" content="Windows 11（24H2/25H2）更换文件夹与回收站图标教程｜空满自动切换与缓存修复【2026】">
-  <meta property="og:description" content="详解 Windows 11 24H2/25H2 使用 .ico 更换文件夹图标、设置回收站空满自动切换，以及图标模糊或不刷新时重建图标缓存的完整命令。">
-  <meta property="og:url" content="https://zoybzo.github.io/cozyicons/zh/guides/windows-11-folder-icons/">
-  <meta property="og:image" content="https://zoybzo.github.io/cozyicons/assets/og-cover.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:locale" content="zh_CN">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../../../assets/style.css">
+  <meta name="robots" content="noindex">
+  <title>Cozyicons has moved → cozyicons.trurlbase.com</title>
+  <link rel="canonical" href="https://cozyicons.trurlbase.com/zh/guides/windows-11-folder-icons/">
+  <meta http-equiv="refresh" content="0; url=https://cozyicons.trurlbase.com/zh/guides/windows-11-folder-icons/">
   <style>
-.guide-hero{padding:48px 0 28px;background:radial-gradient(1100px 440px at 10% -12%,#FFE7D4 0%,rgba(255,231,212,0) 60%),#F8F1E6;border-bottom:1px solid var(--line)}
-.breadcrumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13.5px;color:var(--muted);margin:0 0 18px}
-.breadcrumbs a{text-decoration:none;border-bottom:1px solid transparent}
-.breadcrumbs a:hover{color:var(--accent-dark);border-color:var(--accent)}
-.breadcrumbs span[aria-hidden]{opacity:.55}
-.guide-meta{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:13.5px;color:var(--muted);margin:14px 0 22px;font-weight:600}
-.guide-bluf{background:#FFFDF8;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 16px 16px 0;padding:18px 22px;margin:0 0 6px;box-shadow:0 8px 22px rgba(33,26,20,.05)}
-.guide-bluf-label{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:6px}
-.guide-bluf p{margin:0;color:var(--ink);font-size:16.5px;line-height:1.68}
-.guide-main{padding:44px 0 68px;background:#F8F1E6}
-.guide-article{display:grid;gap:42px}
-.guide-article section h2{font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:clamp(23px,2.7vw,31px);line-height:1.28;margin:0 0 14px;color:var(--ink)}
-.guide-article section p{margin:0 0 14px;color:#3F352D;font-size:16.5px;line-height:1.78}
-.guide-article section p:last-child{margin-bottom:0}
-.step-list{list-style:none;counter-reset:st;padding:0;margin:18px 0 0;display:grid;gap:14px}
-.step-list li{counter-increment:st;position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px 18px 62px}
-.step-list li::before{content:counter(st);position:absolute;left:18px;top:18px;width:30px;height:30px;border-radius:9px;background:#FFE4D2;color:var(--accent-dark);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
-.step-list li strong{display:block;font-size:16.5px;color:var(--ink);margin-bottom:4px}
-.step-list li span{color:#4B4037;font-size:15.5px;line-height:1.68}
-.note-box{margin:18px 0 0;padding:14px 18px;background:#FFFDF8;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;font-size:15px;color:#4B4037}
-.compare-wrap{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
-.compare-table{width:100%;border-collapse:collapse;font-size:15px;min-width:540px}
-.compare-table th,.compare-table td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-.compare-table thead th{background:#F3EADB;color:var(--ink);font-weight:800;font-size:14px}
-.compare-table tbody tr:last-child td{border-bottom:0}
-.compare-table td:first-child{font-weight:700;color:var(--ink);width:26%}
-.cmd-block{margin:14px 0;background:#211A14;color:#FAF5EC;border-radius:14px;padding:16px 18px;overflow-x:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;line-height:1.65;border:1px solid #3A2E25}
-.cmd-block code{white-space:pre}
-.guide-cta{background:#211A14;color:#FAF5EC;border-radius:24px;padding:30px 30px 28px;border:1px solid #3A2E25;box-shadow:0 18px 36px rgba(33,26,20,.14)}
-.guide-cta .cta-eyebrow{display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(235,82,10,.2);color:#FFB48A;font-size:12.5px;font-weight:800;letter-spacing:.04em;margin-bottom:12px}
-.guide-cta h2{color:#FFFDF8;font-family:Georgia,"Songti SC","Noto Serif SC",serif;font-size:clamp(22px,2.5vw,29px);margin:0 0 10px}
-.guide-cta p{color:#DDD1C3;margin:0 0 18px;font-size:15.5px;line-height:1.7}
-.guide-cta .planned-note{background:rgba(255,253,248,.07);border:1px solid rgba(255,253,248,.14);border-radius:12px;padding:12px 14px;font-size:14px;color:#E8DCCE;margin:0 0 20px}
-.guide-cta-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.guide-cta-actions a{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1px solid rgba(255,253,248,.22);color:#FAF5EC;background:rgba(255,253,248,.06);transition:border-color .15s ease,background .15s ease}
-.guide-cta-actions a:hover{border-color:#FFB48A;background:rgba(235,82,10,.2)}
-.guide-cta-actions a.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-.guide-cta-actions a.primary:hover{background:var(--accent-dark)}
-.guide-cta-actions a.hub{background:#FFFDF8;border-color:#FFFDF8;color:#211A14}
-.guide-cta-actions a.hub:hover{background:#F3EADB}
-.other-guides{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media (max-width:680px){.other-guides{grid-template-columns:1fr}.step-list li{padding:56px 18px 18px}.step-list li::before{left:18px;top:16px}.guide-cta{padding:24px 20px}}
-.other-guide-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-decoration:none;transition:border-color .15s ease,transform .15s ease}
-.other-guide-card:hover{border-color:var(--accent);transform:translateY(-2px)}
-.other-guide-card small{display:block;color:var(--accent-dark);font-weight:800;font-size:12px;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
-.other-guide-card strong{display:block;font-size:16px;color:var(--ink);line-height:1.4}
-.footer-guides-strip{margin-top:12px;padding-top:12px;border-top:1px solid rgba(245,235,221,.16);font-size:13px;color:#B8AA9B;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
-.footer-guides-strip strong{color:#E8DCCE;font-weight:700}
-kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;background:#F3EADB;border:1px solid #D9CDBB;border-bottom-width:2px;border-radius:6px;padding:1px 6px;color:#211A14}
-</style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cozyicons","item":"https://zoybzo.github.io/cozyicons/zh/"},{"@type":"ListItem","position":2,"name":"教程","item":"https://zoybzo.github.io/cozyicons/zh/#how-to"},{"@type":"ListItem","position":3,"name":"Windows 11（24H2/25H2）更换文件夹与回收站图标教程","item":"https://zoybzo.github.io/cozyicons/zh/guides/windows-11-folder-icons/"}]},{"@type":"HowTo","name":"在 Windows 11 24H2/25H2 上更换文件夹和回收站图标","description":"详解 Windows 11 24H2/25H2 使用 .ico 更换文件夹图标、设置回收站空满自动切换，以及图标模糊或不刷新时重建图标缓存的完整命令。","totalTime":"PT3M","inLanguage":"zh-CN","tool":[{"@type":"HowToTool","name":"文件资源管理器（Windows 11 24H2 / 25H2）"},{"@type":"HowToTool","name":"多尺寸 .ico 图标文件"}],"step":[{"@type":"HowToStep","position":1,"name":"把 .ico 文件夹放到固定位置","text":"解压图标包，把 ico 文件夹复制到不会随便移动或删除的位置，例如 D:\\Icons\\Cozyicons 或 C:\\Users\\你的用户名\\Pictures\\Icons。"},{"@type":"HowToStep","position":2,"name":"打开文件夹「属性」","text":"右键要美化的文件夹，选择「属性」（也可以选中文件夹后直接按 Alt + Enter）。"},{"@type":"HowToStep","position":3,"name":"切到「自定义」→「更改图标」","text":"在属性窗口顶部点击「自定义」选项卡，再点底部的「更改图标…」按钮。"},{"@type":"HowToStep","position":4,"name":"浏览并选择 .ico 文件","text":"点「浏览…」，选中多尺寸 .ico 文件（建议 16–256px），依次点「打开」→「确定」→「应用」→「确定」。"},{"@type":"HowToStep","position":5,"name":"没立刻生效就按 F5 刷新","text":"在桌面或资源管理器空白处点一下，按 F5 即可刷新图标显示。"},{"@type":"HowToStep","position":6,"name":"打开「桌面图标设置」","text":"打开「设置」（Win + I）→ 个性化 → 主题 → 相关设置 → 点击「桌面图标设置」。"},{"@type":"HowToStep","position":7,"name":"设置「回收站（满）」图标","text":"选中「回收站（满）」→ 点击「更改图标…」→ 浏览选择对应的满状态 .ico → 点确定。"},{"@type":"HowToStep","position":8,"name":"设置「回收站（空）」图标","text":"再选中「回收站（空）」→ 用同样步骤选择空状态 .ico → 点确定。"},{"@type":"HowToStep","position":9,"name":"应用并检查切换效果","text":"点击「应用」→「确定」。如果桌面还是旧图，右键桌面点「刷新」或按 F5。"}]},{"@type":"FAQPage","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"Windows 11 24H2 和 25H2 能正常用 .ico 图标包吗？","acceptedAnswer":{"@type":"Answer","text":"完全可以。标准多尺寸 .ico（16×16 到 256×256）在 Windows 11 24H2、25H2 以及 Windows 10 上都能通过系统自带属性菜单直接使用。"}},{"@type":"Question","name":"为什么换好的图标过几天变回默认黄文件夹？","acceptedAnswer":{"@type":"Answer","text":"最常见原因是源 .ico 文件被移动、改名或删除了。请把它放在 D:\\Icons 这类固定路径下，再重新指定一次。"}},{"@type":"Question","name":"回收站空和满的图标真的会自动切换吗？","acceptedAnswer":{"@type":"Answer","text":"会的。只要在「桌面图标设置」里同时给「回收站（空）」和「回收站（满）」选好对应图标，Windows 11 就会根据里面有没有文件自动切换。"}},{"@type":"Question","name":"换完图标后模糊或卡住不更新怎么办？","acceptedAnswer":{"@type":"Answer","text":"先按 F5 刷新桌面，再运行 ie4uinit.exe -show；若仍未恢复，删除 %localappdata%\\Microsoft\\Windows\\Explorer 下的 iconcache* 文件并重启 explorer.exe 即可。"}}]}]}</script>
+    body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#FAF5EC;color:#211A14;font-family:-apple-system,BlinkMacSystemFont,"Inter","Helvetica Neue","Hiragino Sans","PingFang SC",sans-serif;line-height:1.6}
+    main{max-width:520px;background:#FFFDF8;border:1px solid #E7DDCF;border-radius:20px;padding:32px;text-align:center;box-shadow:0 18px 50px rgba(33,26,20,.08)}
+    h1{margin:0 0 10px;font-family:Georgia,"Songti SC",serif;font-size:28px;line-height:1.2}
+    p{margin:0 0 16px;color:#6E6258;font-size:15px}
+    a{display:inline-block;padding:11px 20px;border-radius:999px;background:#EB520A;color:#FFFDF8;font-weight:700;text-decoration:none}
+  </style>
 </head>
 <body>
-<header class="site">
-  <div class="wrap">
-    <a class="brand" href="../../../zh/"><img src="../../../assets/favicon.svg" alt="" width="30" height="30">Cozyicons</a>
-    <nav class="top" aria-label="主导航">
-      <a href="../../../zh/#packs">图标包</a>
-      <a href="../../../zh/guides/macos-tahoe-folder-icons/">教程</a>
-      <a href="../../../zh/#buy">购买渠道</a>
-      <a class="lang" href="../../../guides/windows-11-folder-icons/" lang="en">English</a>
-    </nav>
-  </div>
-</header>
-<main>
-  <section class="guide-hero">
-    <div class="wrap narrow">
-      <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="../../../zh/">Cozyicons</a>
-        <span aria-hidden="true">/</span>
-        <a href="../../../zh/#how-to">教程</a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">Windows 11 24H2 / 25H2 · 教程</span>
-      </nav>
-      <p class="eyebrow">Windows 11 24H2 / 25H2 · 教程</p>
-      <h1>Windows 11（24H2/25H2）更换文件夹与回收站图标教程</h1>
-      <div class="guide-meta">
-        <span>更新于 2026 年 12 月 26 日</span>
-        <span>阅读约 4 分钟</span>
-        <span>支持 Windows 11 24H2 / 25H2 与 Windows 10</span>
-      </div>
-      <div class="guide-bluf">
-        <span class="guide-bluf-label">一句话结论</span>
-        <p>在 Windows 11 24H2 或 25H2 上更换文件夹图标，只需右键文件夹 → 属性 → 自定义 → 更改图标，选择多尺寸 .ico 文件并应用。回收站可在「桌面图标设置」里分别指定「空」和「满」图标实现自动切换。记得把图标包放在 D:\Icons 这类固定目录以免失效。</p>
-      </div>
-    </div>
-  </section>
-
-  <div class="guide-main">
-    <div class="wrap narrow guide-article">
-      <section>
-        <h2>Windows 11 24H2 / 25H2 怎么更换文件夹图标？</h2>
-        <p>Windows 会在自定义过的文件夹内生成隐藏的 desktop.ini 记录图标路径，所以提前把 .ico 放到固定位置可以避免日后失效。</p>
-        <ol class="step-list">
-          <li><strong>把 .ico 文件夹放到固定位置</strong><span>解压图标包，把 ico 文件夹复制到不会随便移动或删除的位置，例如 D:\Icons\Cozyicons 或 C:\Users\你的用户名\Pictures\Icons。</span></li>
-          <li><strong>打开文件夹「属性」</strong><span>右键要美化的文件夹，选择「属性」（也可以选中文件夹后直接按 Alt + Enter）。</span></li>
-          <li><strong>切到「自定义」→「更改图标」</strong><span>在属性窗口顶部点击「自定义」选项卡，再点底部的「更改图标…」按钮。</span></li>
-          <li><strong>浏览并选择 .ico 文件</strong><span>点「浏览…」，选中多尺寸 .ico 文件（建议 16–256px），依次点「打开」→「确定」→「应用」→「确定」。</span></li>
-          <li><strong>没立刻生效就按 F5 刷新</strong><span>在桌面或资源管理器空白处点一下，按 F5 即可刷新图标显示。</span></li>
-        </ol>
-        <p class="note-box">注意：设置好后请勿移动、重命名或删除源 .ico 文件。如果放在 OneDrive 目录里，建议勾选「始终保留在此设备上」，避免变成仅联机文件后失效。</p>
-      </section>
-
-      <section>
-        <h2>怎么设置回收站「空 / 满」图标自动切换？</h2>
-        <p>和 macOS 不同，Windows 11 原生支持分别指定回收站「空」和「满」两个图标，删除文件或清空回收站时会自动切换。</p>
-        <ol class="step-list">
-          <li><strong>打开「桌面图标设置」</strong><span>打开「设置」（Win + I）→ 个性化 → 主题 → 相关设置 → 点击「桌面图标设置」。</span></li>
-          <li><strong>设置「回收站（满）」图标</strong><span>选中「回收站（满）」→ 点击「更改图标…」→ 浏览选择对应的满状态 .ico → 点确定。</span></li>
-          <li><strong>设置「回收站（空）」图标</strong><span>再选中「回收站（空）」→ 用同样步骤选择空状态 .ico → 点确定。</span></li>
-          <li><strong>应用并检查切换效果</strong><span>点击「应用」→「确定」。如果桌面还是旧图，右键桌面点「刷新」或按 F5。</span></li>
-        </ol>
-      </section>
-
-      <section>
-        <h2>Windows 11 24H2 / 25H2 图标模糊或不刷新，怎么重置图标缓存？</h2>
-        <p>更新 Windows 11 24H2/25H2 或连续多次更换图标后，偶尔会出现缓存卡死、模糊或变回旧图的情况。先试轻量刷新命令，不行再重建缓存数据库。</p>
-        <div class="cmd-block"><code>ie4uinit.exe -show</code></div>
-        <p>如果刷新后依旧异常，请在命令提示符（CMD）中依次运行以下命令，重启资源管理器并重建缓存：</p>
-        <div class="cmd-block"><code>taskkill /f /im explorer.exe
-del /a /q &quot;%localappdata%\IconCache.db&quot;
-del /a /f /q &quot;%localappdata%\Microsoft\Windows\Explorer\iconcache*&quot;
-start explorer.exe</code></div>
-        <p class="note-box">如果删除某个 iconcache 文件时提示被占用，先关闭多余的资源管理器窗口或删除后重启一次电脑，Windows 会在登录后自动重建干净的缓存。</p>
-      </section>
-      <section>
-        <h2>常见问题</h2>
-        <div class="faq-list">
-          <div class="faq"><h3>Windows 11 24H2 和 25H2 能正常用 .ico 图标包吗？</h3><p>完全可以。标准多尺寸 .ico（16×16 到 256×256）在 Windows 11 24H2、25H2 以及 Windows 10 上都能通过系统自带属性菜单直接使用。</p></div>
-          <div class="faq"><h3>为什么换好的图标过几天变回默认黄文件夹？</h3><p>最常见原因是源 .ico 文件被移动、改名或删除了。请把它放在 D:\Icons 这类固定路径下，再重新指定一次。</p></div>
-          <div class="faq"><h3>回收站空和满的图标真的会自动切换吗？</h3><p>会的。只要在「桌面图标设置」里同时给「回收站（空）」和「回收站（满）」选好对应图标，Windows 11 就会根据里面有没有文件自动切换。</p></div>
-          <div class="faq"><h3>换完图标后模糊或卡住不更新怎么办？</h3><p>先按 F5 刷新桌面，再运行 ie4uinit.exe -show；若仍未恢复，删除 %localappdata%\Microsoft\Windows\Explorer 下的 iconcache* 文件并重启 explorer.exe 即可。</p></div>
-        </div>
-      </section>
-
-      <section class="guide-cta">
-        <span class="cta-eyebrow">Cozyicons · 8 套 · 96 枚原创图标</span>
-        <h2>想把桌面文件夹一次换成同一套画风？</h2>
-        <p>每套 Cozyicons 都包含 8 个文件夹图标 + 4 个配套回收站图标（空/满），附 1024×1024 透明 PNG、macOS 原生 .icns 与 Windows 多尺寸 .ico，以及中英双语快速上手指南。</p>
-        <p class="planned-note">已上线：免费试用包（6 枚，$0+）与 8 合 1 全家桶（96 枚，$14.99 / 约 4.7 折）。</p>
-        <p class="planned-note"><strong>Free Tool — cozyicons-swap:</strong> <a href="https://github.com/Zoybzo/cozyicons-swap" target="_blank" rel="noopener" style="color:#FFB88C;text-decoration:underline">github.com/Zoybzo/cozyicons-swap</a> (MIT, batch apply &amp; one-click restore, verified on macOS incl. Tahoe 26; Windows PowerShell script included)</p>
-        <div class="guide-cta-actions">
-          <a class="hub" href="https://zoybzo.github.io/cozyicons/zh/">查看全部 8 套</a>
-          <a class="primary" href="https://payhip.com/cozyicons" target="_blank" rel="noopener">Payhip · 海外 · $3.99</a>
-          <a href="https://hadequing.gumroad.com/" target="_blank" rel="noopener">Gumroad · 海外 · $3.99</a>
-          <a href="https://ko-fi.com/cozyicons/shop" target="_blank" rel="noopener">Ko-fi · 海外 · $3.99+</a>
-          <a href="https://cozyicons.booth.pm/" target="_blank" rel="noopener">BOOTH · 日本 · ¥500</a>
-        </div>
-      </section>
-
-      <section>
-        <h2>更多桌面美化教程</h2>
-        <div class="other-guides">
-          <a class="other-guide-card" href="../../../zh/guides/macos-tahoe-folder-icons/">
-            <small>macOS 26 Tahoe</small>
-            <strong>macOS Tahoe 26+ 更换文件夹图标教程</strong>
-          </a>
-          <a class="other-guide-card" href="../../../zh/guides/windows-11-folder-icons/">
-            <small>Windows 11 24H2 / 25H2</small>
-            <strong>Windows 11 24H2/25H2 文件夹与回收站教程</strong>
-          </a>
-        </div>
-      </section>
-    </div>
-  </div>
-</main>
-<footer class="site">
-  <div class="wrap">
-    <div class="footer-row">
-      <p>© 2026 Cozyicons · Mac / Windows 原创文件夹图标 · by Trurl’s Super Base</p>
-      <p class="langs"><a href="../../../guides/windows-11-folder-icons/">English</a> · <a href="../../../ja/guides/windows-11-folder-icons/">日本語</a> · <a href="../../../zh/guides/windows-11-folder-icons/" aria-current="page">中文</a></p>
-    </div>
-    <div class="footer-guides-strip">
-      <strong>教程：</strong>
-      <a href="../../../zh/guides/macos-tahoe-folder-icons/">macOS Tahoe 26+ 更换文件夹图标教程</a>
-      <a href="../../../zh/guides/windows-11-folder-icons/">Windows 11 24H2/25H2 文件夹与回收站教程</a>
-      <a href="../../../zh/">查看全部 8 套</a>
-    </div>
-  </div>
-</footer>
+  <main>
+    <h1>Cozyicons has moved</h1>
+    <p>Cozyicons 官网已迁移至 <strong>cozyicons.trurlbase.com</strong>，正在跳转…</p>
+    <a href="https://cozyicons.trurlbase.com/zh/guides/windows-11-folder-icons/">Continue to cozyicons.trurlbase.com →</a>
+  </main>
+  <script>location.replace("https://cozyicons.trurlbase.com/zh/guides/windows-11-folder-icons/" + location.search + location.hash);</script>
 </body>
 </html>
